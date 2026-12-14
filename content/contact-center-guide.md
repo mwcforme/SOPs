@@ -63,6 +63,8 @@ The J2 system handles most texts, emails, card moves and record-keeping automati
 2. Save. The system texts the new time automatically.
 3. If the new time is more than 24 hours away, the patient is asked to reply YES again. Within 24 hours, it confirms automatically.
 
+**You can also change the calendar/location** on the same appointment. If a contact asks to book at a different clinic, just edit the existing appointment and swap the calendar — no need to delete or create a new one.
+
 **Do NOT cancel and rebook.** That sends cancellation texts to the patient.
 
 ### Fixing a wrong appointment
