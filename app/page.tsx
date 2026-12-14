@@ -22,7 +22,7 @@ export default function Home() {
       {latest && (
         <div className="bg-[#0B1029] text-white rounded-lg px-4 py-2.5 mb-6 flex flex-wrap items-center justify-between gap-2 text-sm">
           <span>
-            <strong>Version {latest.version}</strong> — Last updated {latest.date}
+            <strong>Version {latest.version}</strong> — Last updated {latest.date} by {latest.author}
           </span>
           <Link href="/changelog" className="text-white/60 hover:text-white text-xs underline underline-offset-2">
             View changelog

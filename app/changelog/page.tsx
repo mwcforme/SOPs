@@ -27,7 +27,7 @@ export default function ChangelogPage() {
                 </div>
                 <div className="flex-1 min-w-0">
                   <p className="text-sm font-medium text-[#0B0F19] truncate">{entry.message}</p>
-                  <p className="text-xs text-[#9CA3AF] mt-0.5">{entry.date} · {entry.hash}</p>
+                  <p className="text-xs text-[#9CA3AF] mt-0.5">{entry.date} · {entry.author} · {entry.hash}</p>
                 </div>
               </div>
             ))}
