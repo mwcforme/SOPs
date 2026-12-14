@@ -69,3 +69,13 @@
   font-style: italic;
   color: #6b7280;
 }
+
+.sop-article a {
+  color: #2563eb;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.sop-article a:hover {
+  color: #1d4ed8;
+}
