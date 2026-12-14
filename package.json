@@ -1,0 +1,31 @@
+{
+  "name": "sops",
+  "version": "1.0.0",
+  "description": "Richmond · Newport News · Virginia Beach",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mwcforme/SOPs.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/mwcforme/SOPs/issues"
+  },
+  "homepage": "https://github.com/mwcforme/SOPs#readme",
+  "dependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "next": "^16.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^7.0.2"
+  }
+}
