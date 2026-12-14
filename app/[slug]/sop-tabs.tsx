@@ -17,7 +17,6 @@ export function SOPTabs({ tabs, toc }: { tabs: Tab[]; toc: TOCItem[] }) {
   const [activeTab, setActiveTab] = useState(tabs[0]?.id ?? "all");
   const current = tabs.find((t) => t.id === activeTab) ?? tabs[0];
 
-  // Map section ID → tab ID for quick lookup.
   const sectionToTab = new Map<string, string>();
   for (const tab of tabs) {
     for (const section of tab.sections) {
@@ -26,12 +25,10 @@ export function SOPTabs({ tabs, toc }: { tabs: Tab[]; toc: TOCItem[] }) {
   }
 
   const scrollToSection = useCallback((sectionId: string) => {
-    // Switch tab if needed.
     const targetTab = sectionToTab.get(sectionId);
     if (targetTab && targetTab !== activeTab) {
       setActiveTab(targetTab);
     }
-    // Wait for render, then scroll.
     requestAnimationFrame(() => {
       requestAnimationFrame(() => {
         const el = document.getElementById(sectionId);
@@ -44,7 +41,6 @@ export function SOPTabs({ tabs, toc }: { tabs: Tab[]; toc: TOCItem[] }) {
     });
   }, [activeTab, sectionToTab]);
 
-  // Handle hash on load.
   useEffect(() => {
     const hash = window.location.hash.slice(1);
     if (hash) scrollToSection(hash);
@@ -52,7 +48,7 @@ export function SOPTabs({ tabs, toc }: { tabs: Tab[]; toc: TOCItem[] }) {
 
   return (
     <div className="flex gap-6">
-      {/* Sidebar TOC */}
+      {/* Sidebar TOC — desktop only */}
       <aside className="hidden lg:block w-56 shrink-0">
         <div className="sticky top-16">
           <div className="bg-white rounded-xl border border-[#E2E4E9] p-4">
@@ -78,33 +74,35 @@ export function SOPTabs({ tabs, toc }: { tabs: Tab[]; toc: TOCItem[] }) {
 
       {/* Main content */}
       <div className="flex-1 min-w-0">
-        {/* Tab bar */}
+        {/* Tab bar — horizontally scrollable on mobile */}
         {tabs.length > 1 && (
-          <div className="flex gap-1 bg-white rounded-xl border border-[#E2E4E9] p-1.5 mb-6">
-            {tabs.map((tab) => (
-              <button
-                key={tab.id}
-                onClick={() => setActiveTab(tab.id)}
-                className={`px-4 py-2 text-sm font-medium rounded-lg whitespace-nowrap transition-colors ${
-                  activeTab === tab.id
-                    ? "bg-[#0B1029] text-white"
-                    : "text-[#6B7280] hover:bg-[#F5F6F8]"
-                }`}
-              >
-                {tab.label}
-                <span className={`ml-1.5 text-xs ${activeTab === tab.id ? "text-white/50" : "text-[#9CA3AF]"}`}>
-                  {tab.sections.length}
-                </span>
-              </button>
-            ))}
+          <div className="overflow-x-auto -mx-4 px-4 sm:mx-0 sm:px-0 mb-4 sm:mb-6">
+            <div className="inline-flex gap-1 bg-white rounded-xl border border-[#E2E4E9] p-1.5 min-w-max">
+              {tabs.map((tab) => (
+                <button
+                  key={tab.id}
+                  onClick={() => setActiveTab(tab.id)}
+                  className={`px-3 sm:px-4 py-2 text-xs sm:text-sm font-medium rounded-lg whitespace-nowrap transition-colors ${
+                    activeTab === tab.id
+                      ? "bg-[#0B1029] text-white"
+                      : "text-[#6B7280] hover:bg-[#F5F6F8]"
+                  }`}
+                >
+                  {tab.label}
+                  <span className={`ml-1 sm:ml-1.5 text-[10px] sm:text-xs ${activeTab === tab.id ? "text-white/50" : "text-[#9CA3AF]"}`}>
+                    {tab.sections.length}
+                  </span>
+                </button>
+              ))}
+            </div>
           </div>
         )}
 
         {/* Sections */}
-        <div className="space-y-6">
+        <div className="space-y-4 sm:space-y-6">
           {current?.sections.map((section) => (
-            <div key={section.id} id={section.id} className="bg-white rounded-xl border border-[#E2E4E9] p-8 sop-article scroll-mt-16">
-              <h2 className="text-xl font-bold text-[#0B0F19] mb-4 pb-3 border-b border-[#E2E4E9]">
+            <div key={section.id} id={section.id} className="bg-white rounded-xl border border-[#E2E4E9] p-4 sm:p-8 sop-article scroll-mt-16">
+              <h2 className="text-lg sm:text-xl font-bold text-[#0B0F19] mb-3 sm:mb-4 pb-3 border-b border-[#E2E4E9]">
                 {section.title.replace(/^\d+\.\s*/, "")}
               </h2>
               <div

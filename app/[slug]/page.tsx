@@ -24,7 +24,6 @@ export default async function SOPPage({ params }: { params: Promise<{ slug: stri
   const sop = getSOPBySlug(slug);
   if (!sop) notFound();
 
-  // Group sections by type
   const grouped = new Map<string, { id: string; title: string; html: string }[]>();
   for (const section of sop.sections) {
     const type = section.type;
@@ -36,7 +35,6 @@ export default async function SOPPage({ params }: { params: Promise<{ slug: stri
     });
   }
 
-  // Build tabs in a consistent order
   const tabs = TYPE_ORDER
     .filter((type) => grouped.has(type))
     .map((type) => ({
@@ -45,7 +43,6 @@ export default async function SOPPage({ params }: { params: Promise<{ slug: stri
       sections: grouped.get(type)!,
     }));
 
-  // If only one tab type, show everything flat
   if (tabs.length <= 1) {
     tabs.length = 0;
     tabs.push({
@@ -59,28 +56,24 @@ export default async function SOPPage({ params }: { params: Promise<{ slug: stri
     });
   }
 
-  // Table of contents from all sections
   const toc = sop.sections.map((s) => ({ id: s.id, title: s.title }));
 
   return (
-    <div className="max-w-7xl mx-auto px-6 py-8">
-      {/* Breadcrumb */}
-      <Link href="/" className="text-sm text-[#C94F00] hover:text-[#A84200] hover:underline mb-4 inline-block">
+    <div className="max-w-7xl mx-auto px-4 sm:px-6 py-4 sm:py-8">
+      <Link href="/" className="text-sm text-[#C94F00] hover:text-[#A84200] hover:underline mb-3 sm:mb-4 inline-block">
         ← All SOPs
       </Link>
 
-      {/* Header */}
-      <div className="bg-white rounded-xl border border-[#E2E4E9] p-8 mb-6">
-        <h1 className="text-2xl font-bold text-[#0B0F19] mb-1">{sop.title}</h1>
-        {sop.subtitle && <p className="text-[#6B7280] mb-4">{sop.subtitle}</p>}
-        <div className="flex items-center gap-3 text-sm text-[#9CA3AF]">
-          <span className="bg-[#F5F6F8] px-2.5 py-1 rounded text-[#0B0F19] font-medium">{sop.audience}</span>
+      <div className="bg-white rounded-xl border border-[#E2E4E9] p-4 sm:p-8 mb-4 sm:mb-6">
+        <h1 className="text-xl sm:text-2xl font-bold text-[#0B0F19] mb-1">{sop.title}</h1>
+        {sop.subtitle && <p className="text-sm sm:text-base text-[#6B7280] mb-3 sm:mb-4">{sop.subtitle}</p>}
+        <div className="flex flex-wrap items-center gap-2 sm:gap-3 text-xs sm:text-sm text-[#9CA3AF]">
+          <span className="bg-[#F5F6F8] px-2 sm:px-2.5 py-0.5 sm:py-1 rounded text-[#0B0F19] font-medium">{sop.audience}</span>
           <span>Updated {sop.lastUpdated}</span>
-          <span className="bg-[#0B1029]/5 text-[#0B1029] px-2.5 py-1 rounded font-medium">{sop.category}</span>
+          <span className="bg-[#0B1029]/5 text-[#0B1029] px-2 sm:px-2.5 py-0.5 sm:py-1 rounded font-medium">{sop.category}</span>
         </div>
       </div>
 
-      {/* TOC + Tabs + Content — all managed by SOPTabs */}
       <SOPTabs tabs={tabs} toc={toc} />
     </div>
   );
