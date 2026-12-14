@@ -71,43 +71,17 @@ export default async function SOPPage({ params }: { params: Promise<{ slug: stri
 
       {/* Header */}
       <div className="bg-white rounded-xl border border-gray-200 p-8 mb-6">
-        <div className="flex items-start justify-between">
-          <div>
-            <h1 className="text-2xl font-bold text-gray-900 mb-1">{sop.title}</h1>
-            {sop.subtitle && <p className="text-gray-500 mb-4">{sop.subtitle}</p>}
-            <div className="flex items-center gap-3 text-sm text-gray-400">
-              <span className="bg-gray-100 px-2.5 py-1 rounded text-gray-600 font-medium">{sop.audience}</span>
-              <span>Updated {sop.lastUpdated}</span>
-              <span className="bg-blue-50 text-blue-700 px-2.5 py-1 rounded font-medium">{sop.category}</span>
-            </div>
-          </div>
+        <h1 className="text-2xl font-bold text-gray-900 mb-1">{sop.title}</h1>
+        {sop.subtitle && <p className="text-gray-500 mb-4">{sop.subtitle}</p>}
+        <div className="flex items-center gap-3 text-sm text-gray-400">
+          <span className="bg-gray-100 px-2.5 py-1 rounded text-gray-600 font-medium">{sop.audience}</span>
+          <span>Updated {sop.lastUpdated}</span>
+          <span className="bg-blue-50 text-blue-700 px-2.5 py-1 rounded font-medium">{sop.category}</span>
         </div>
       </div>
 
-      <div className="flex gap-6">
-        {/* Sidebar TOC */}
-        <aside className="hidden lg:block w-56 shrink-0">
-          <div className="sticky top-16 bg-white rounded-xl border border-gray-200 p-4">
-            <h3 className="text-xs font-semibold text-gray-400 uppercase tracking-wider mb-3">On this page</h3>
-            <nav className="space-y-1">
-              {toc.map((item) => (
-                <a
-                  key={item.id}
-                  href={`#${item.id}`}
-                  className="block text-sm text-gray-600 hover:text-blue-600 py-1 truncate"
-                >
-                  {item.title.replace(/^\d+\.\s*/, "")}
-                </a>
-              ))}
-            </nav>
-          </div>
-        </aside>
-
-        {/* Main content with tabs */}
-        <div className="flex-1 min-w-0">
-          <SOPTabs tabs={tabs} />
-        </div>
-      </div>
+      {/* TOC + Tabs + Content — all managed by SOPTabs */}
+      <SOPTabs tabs={tabs} toc={toc} />
     </div>
   );
 }
