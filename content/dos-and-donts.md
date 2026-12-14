@@ -10,6 +10,12 @@ lastUpdated: Dec 14, 2026
 
 These rules apply to everyone — PCCs, VAs, contact center staff, and managers. When in doubt, follow these.
 
+## Important: Same-day and short-notice bookings
+
+**For appointments booked less than 24 hours out, the patient will NOT get the text asking them to reply "YES" to confirm. Everything else works the same.**
+
+**The appointment will still show as "New" in the system. That is only how it is displayed — it does not affect anything. Nothing needs to be done about it.**
+
 ## Do's and don'ts: Appointments
 
 | Do | Don't |
