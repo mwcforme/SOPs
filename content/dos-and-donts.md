@@ -16,6 +16,12 @@ These rules apply to everyone — PCCs, VAs, contact center staff, and managers.
 
 **The appointment will still show as "New" in the system. That is only how it is displayed — it does not affect anything. Nothing needs to be done about it.**
 
+## Important: Intake forms
+
+**Never copy and paste an intake link from one contact to another. Each link belongs to one patient.**
+
+**If a patient asks for an intake form or still needs to fill one out, send it using the "New Intake" template.**
+
 ## Do's and don'ts: Appointments
 
 | Do | Don't |
