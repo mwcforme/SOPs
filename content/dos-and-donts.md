@@ -22,6 +22,25 @@ These rules apply to everyone — PCCs, VAs, contact center staff, and managers.
 
 **If a patient asks for an intake form or still needs to fill one out, send it with the "New Intake Link." You can find it in Email templates and SMS Snippets.**
 
+## Reference: Call dispositions
+
+After every call, pick the disposition that matches. The system uses it to decide the next step.
+
+| Disposition | What It Means |
+| --- | --- |
+| **Reached – Appointment Set** | They booked |
+| **Reached – Qualified – Price Objection** | Qualified, but stuck on price |
+| **Reached – Callback Needed** | Call them back later |
+| **Reached – Not Interested** | Not interested |
+| **Reached – Hung Up** | They hung up |
+| **Reached – Do Not Call** | Do not contact again |
+| **Reached – Not Qualified** | Not a qualified lead |
+| **No Answer** | No answer or voicemail |
+| **Bad Number – Not a Lead** | Wrong number, not a real lead |
+| **Bad Number – Valid Lead** | Real lead, wrong number |
+
+**Pick one after every call.** The system routes the lead based on your choice — skipping this breaks the follow-up flow.
+
 ## Do's and don'ts: Appointments
 
 | Do | Don't |
