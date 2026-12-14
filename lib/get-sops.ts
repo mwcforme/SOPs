@@ -45,13 +45,17 @@ function splitSections(body: string): Section[] {
   const sections: Section[] = [];
   const parts = body.split(/^## /m);
 
-  for (const part of parts) {
+  for (let p = 0; p < parts.length; p++) {
+    const part = parts[p];
     if (!part.trim()) continue;
     const lines = part.split("\n");
     const titleLine = lines[0].trim();
     const content = lines.slice(1).join("\n").trim();
 
     if (!titleLine) continue;
+
+    // Skip the intro text before the first ## heading (it has no ## prefix)
+    if (p === 0 && !body.startsWith("## ")) continue;
 
     const id = titleLine.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
     const type = detectSectionType(titleLine);
