@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { getAllSOPs } from "@/lib/get-sops";
+import { getLatestVersion, getVersionHistory } from "@/lib/version";
 
 const CATEGORY_COLORS: Record<string, string> = {
   "Contact Center": "border-l-[#C94F00]",
@@ -12,9 +13,23 @@ const CATEGORY_COLORS: Record<string, string> = {
 
 export default function Home() {
   const sops = getAllSOPs();
+  const latest = getLatestVersion();
+  const history = getVersionHistory(10);
 
   return (
     <main className="max-w-7xl mx-auto px-4 sm:px-6 py-6 sm:py-10">
+      {/* Version banner */}
+      {latest && (
+        <div className="bg-[#0B1029] text-white rounded-lg px-4 py-2.5 mb-6 flex flex-wrap items-center justify-between gap-2 text-sm">
+          <span>
+            <strong>Version {latest.version}</strong> — Last updated {latest.date}
+          </span>
+          <Link href="/changelog" className="text-white/60 hover:text-white text-xs underline underline-offset-2">
+            View changelog
+          </Link>
+        </div>
+      )}
+
       <div className="mb-6 sm:mb-8">
         <h2 className="text-xl sm:text-2xl font-bold text-[#0B0F19] mb-2">Standard Operating Procedures</h2>
         <p className="text-sm sm:text-base text-[#6B7280] max-w-xl">
