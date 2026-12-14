@@ -1,10 +1,18 @@
-How to Use the Opportunity Card (J2) 
+---
+title: Opportunity Card Guide
+subtitle: How to Use the Opportunity Card (J2)
+audience: Contact center staff, PCCs
+category: Pipeline
+lastUpdated: Dec 14, 2026
+---
+
+# How to Use the Opportunity Card (J2) 
 
 Men's Wellness Centers · Contact center & PCC reference · Live setup as of Dec 14, 2026 
 
 Every patient has one opportunity card in the MWC Master Pipeline 12/2026. It shows where the patient is in their journey. The system creates it, moves it and fills most of it. You read it, and after a visit you record the outcome on it. Keep this guide handy. 
 
-1. The card at a glance 
+## The card at a glance 
 
 Who creates it: the system, as soon as a new lead's clinic is known (or when a patient books, calls or replies and has no card yet). The card is named after the patient. 
 
@@ -16,7 +24,7 @@ Filled automatically (don't edit): Stage, Status (open / won / lost), Visit Loca
 
 Filled by you: only the PVO fields, after a visit (Section 4). 
 
-2. The stages 
+## Reference: Pipeline stages 
 
 Usual path of a new patient: 
 
@@ -160,7 +168,7 @@ Nothing. Don't text Do Not Call patients.
 
 Good to know: the card moves to Sold, A&D — Follow Up, No Show or Disqualified when the visit outcome is marked in Mission Control. A cancelled appointment moves it to Cancelled. If the patient books again, the card moves back to a booked stage on its own. 
 
-3. The card's sections 
+## Reference: Card sections and fields 
 
 Section 
 
@@ -206,7 +214,7 @@ Leave alone.
 
  
 
-4. Recording a post-visit outcome 
+## How to record a post-visit outcome 
 
 Open the patient's card in MWC Master Pipeline 12/2026. 
 
@@ -232,7 +240,7 @@ If the card is in the wrong stage, drag it to the right one.
 
 If the wrong outcome was marked in Mission Control, correct it there too, or tell your manager. 
 
-5. Tasks and notes from the card flow 
+## Reference: Tasks and notes 
 
 Task or note 
 
@@ -272,7 +280,7 @@ Read only. No action.
 
  
 
-6. Do's and don'ts 
+## Do's and don'ts 
 
 Do 
 

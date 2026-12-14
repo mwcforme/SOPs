@@ -1,43 +1,47 @@
-/** Simple markdown-to-HTML for tables, headings, lists, bold, code, paragraphs. */
+/** Markdown-to-HTML: tables, headings, lists, bold, code, links, paragraphs. */
 export function renderMarkdown(md: string): string {
   const lines = md.split("\n");
   const html: string[] = [];
   let inTable = false;
   let inList = false;
   let listType: "ul" | "ol" = "ul";
+  let headerRow = true;
 
   for (let i = 0; i < lines.length; i++) {
     const line = lines[i];
     const trimmed = line.trim();
 
+    // Skip the top-level H1 (rendered separately)
+    if (trimmed.match(/^#\s+/) && !trimmed.match(/^##/)) continue;
+
     // Table rows
     if (trimmed.startsWith("|") && trimmed.endsWith("|")) {
       const cells = trimmed.slice(1, -1).split("|").map((c) => c.trim());
-      // Skip separator row
-      if (cells.every((c) => /^[-:]+$/.test(c))) continue;
-      if (!inTable) { html.push('<table class="sop-table">'); inTable = true; }
-      const tag = !html.some((h) => h.includes("<tr>")) ? "th" : "td";
+      if (cells.every((c) => /^[-:]+$/.test(c))) { headerRow = false; continue; }
+      if (!inTable) { html.push('<table>'); inTable = true; headerRow = true; }
+      const tag = headerRow ? "th" : "td";
       html.push(`<tr>${cells.map((c) => `<${tag}>${inline(c)}</${tag}>`).join("")}</tr>`);
       continue;
     }
-    if (inTable) { html.push("</table>"); inTable = false; }
+    if (inTable) { html.push("</table>"); inTable = false; headerRow = true; }
 
     // Headings
-    const hMatch = trimmed.match(/^(#{1,6})\s+(.+)/);
+    const hMatch = trimmed.match(/^(#{2,6})\s+(.+)/);
     if (hMatch) {
       if (inList) { html.push(listType === "ul" ? "</ul>" : "</ol>"); inList = false; }
       const level = hMatch[1].length;
-      html.push(`<h${level}>${inline(hMatch[2])}</h${level}>`);
+      const id = hMatch[2].toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+      html.push(`<h${level} id="${id}">${inline(hMatch[2])}</h${level}>`);
       continue;
     }
 
     // Unordered list
-    if (/^[•\-\*]\s/.test(trimmed)) {
+    if (/^[•\-*]\s/.test(trimmed)) {
       if (!inList || listType !== "ul") {
         if (inList) html.push("</ol>");
         html.push("<ul>"); inList = true; listType = "ul";
       }
-      html.push(`<li>${inline(trimmed.replace(/^[•\-\*]\s+/, ""))}</li>`);
+      html.push(`<li>${inline(trimmed.replace(/^[•\-*]\s+/, ""))}</li>`);
       continue;
     }
 
@@ -53,10 +57,8 @@ export function renderMarkdown(md: string): string {
 
     if (inList) { html.push(listType === "ul" ? "</ul>" : "</ol>"); inList = false; }
 
-    // Empty line
     if (!trimmed) continue;
 
-    // Paragraph
     html.push(`<p>${inline(trimmed)}</p>`);
   }
 
@@ -68,7 +70,7 @@ export function renderMarkdown(md: string): string {
 
 function inline(text: string): string {
   return text
-    .replace(/`([^`]+)`/g, "<code>$1</code>")
+    .replace(/`([^`]+)`/g, '<code class="inline-code">$1</code>')
     .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
     .replace(/\*([^*]+)\*/g, "<em>$1</em>");
 }

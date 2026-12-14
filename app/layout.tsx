@@ -10,18 +10,47 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   const sops = getAllSOPs();
+  const categories = [...new Set(sops.map((s) => s.category))];
+
   return (
     <html lang="en">
-      <body>
-        <header className="site-header">
-          <Link href="/"><h1>MWC Standard Operating Procedures</h1></Link>
+      <body className="bg-gray-50 text-gray-900 antialiased">
+        {/* Header */}
+        <header className="bg-[#1a1a2e] text-white">
+          <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+            <Link href="/" className="flex items-center gap-3 hover:opacity-90">
+              <div className="w-8 h-8 bg-orange-500 rounded-lg flex items-center justify-center font-bold text-sm">M</div>
+              <div>
+                <h1 className="text-lg font-semibold leading-tight">MWC Standard Operating Procedures</h1>
+                <p className="text-xs text-gray-400">Richmond · Newport News · Virginia Beach</p>
+              </div>
+            </Link>
+          </div>
         </header>
-        <nav className="site-nav">
-          <Link href="/">Home</Link>
-          {sops.map((sop) => (
-            <Link key={sop.slug} href={`/${sop.slug}`}>{sop.title}</Link>
-          ))}
+
+        {/* Navigation */}
+        <nav className="bg-white border-b border-gray-200 sticky top-0 z-10">
+          <div className="max-w-7xl mx-auto px-6 flex items-center gap-1 overflow-x-auto">
+            <Link href="/" className="px-4 py-3 text-sm font-medium text-gray-600 hover:text-gray-900 hover:bg-gray-50 rounded-t-lg whitespace-nowrap">
+              Home
+            </Link>
+            {categories.map((cat) => (
+              <div key={cat} className="relative group">
+                <span className="px-4 py-3 text-sm font-medium text-gray-600 hover:text-gray-900 hover:bg-gray-50 rounded-t-lg cursor-default whitespace-nowrap inline-block">
+                  {cat}
+                </span>
+                <div className="absolute left-0 top-full hidden group-hover:block bg-white border border-gray-200 rounded-lg shadow-lg py-1 min-w-48 z-20">
+                  {sops.filter((s) => s.category === cat).map((sop) => (
+                    <Link key={sop.slug} href={`/${sop.slug}`} className="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-50">
+                      {sop.title}
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            ))}
+          </div>
         </nav>
+
         {children}
       </body>
     </html>

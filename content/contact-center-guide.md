@@ -1,10 +1,18 @@
-Contact Center Guide – Handling Leads and Appointments (J2) 
+---
+title: Contact Center Guide
+subtitle: Handling Leads and Appointments (J2)
+audience: Contact center staff, SDRs
+category: Contact Center
+lastUpdated: Dec 14, 2026
+---
+
+# Contact Center Guide – Handling Leads and Appointments (J2) 
 
 Men's Wellness Centers · Richmond · Newport News · Virginia Beach · Live from Dec 14, 2026 
 
 Our new J2 system now sends most texts and emails, moves the cards and keeps the records for you. Your job: talk to patients, book them, and act on the tasks it gives you. This guide shows you how. 
 
-1. The basics: 5 golden rules 
+## The basics: 5 golden rules 
 
 Let the system move the opportunity cards. The one exception is the visit outcome (Section 5). 
 
@@ -16,7 +24,7 @@ After every call, pick a call result (disposition). The system uses it to decide
 
 Don't change calendar settings or calendar notifications. Book, move and cancel appointments only. 
 
-2. New leads 
+## How to handle new leads 
 
 Owner is set for you. Each new lead gets an owner automatically. If no one owns it yet, it goes to the clinic owner: Richmond – D'Sean, Newport News – Ashley, Virginia Beach – Conner. If the clinic isn't known, Rob. 
 
@@ -60,7 +68,7 @@ Logged on the lead. Keep working your tasks.
 
  
 
-3. Booking, confirming, rescheduling, cancelling 
+## How to book, confirm, reschedule and cancel 
 
 Book on the patient's clinic calendar (Richmond, Newport News or Virginia Beach). The system takes it from there: 
 
@@ -84,7 +92,7 @@ Cancelling: only cancel when the patient really wants to cancel. The system then
 
 Opt-outs: if a patient texts STOP, they're opted out automatically. Never text them by hand. If they had a visit booked, you get a task to call about it (see Section 6). 
 
-4. Gated leads (people who can't book online) 
+## Edge cases: Gated leads (people who can't book online) 
 
 Some leads have past no-shows, cancellations or many reschedules. When they try to book again, online booking is blocked ("gated"). You get a "Booking gated" email at info@ and a task "J2 Booking gated – reach out". 
 
@@ -98,7 +106,7 @@ Book it for them on their clinic calendar.
 
 The alert clears itself once they're booked or show up. You don't need to change anything on the contact. 
 
-5. After the visit: recording the outcome 
+## How to record the outcome after a visit 
 
 This is the one thing you do by hand on the card. Use whichever way you find easier. 
 
@@ -124,7 +132,7 @@ Made a mistake? Just change PVO – Outcome to the right answer (or drag the car
 
 Mission Control: the "J2 Mark outcome" task still says to mark the outcome in Mission Control. Keep doing that too until you're told otherwise. 
 
-6. Tasks and alerts you'll get 
+## Reference: Tasks and alerts 
 
 Tasks are assigned to the lead's owner and are due the same day. Most come with an email to info@menswellnesscenters.com. 
 
@@ -312,7 +320,7 @@ Call them today and make it right.
 
 FYI emails (no task): "New booking" and "Visit moved" emails go to consult-results@menswellnesscenters.com. The patient's texts are already handled. You'll also see GHL bell notifications for new leads and second calls. 
 
-7. Quick don'ts 
+## Do's and don'ts 
 
 Don't drag cards between stages – except to record the visit outcome. 
 
