@@ -106,7 +106,7 @@ export function SOPTabs({ tabs, toc }: { tabs: Tab[]; toc: TOCItem[] }) {
                 {section.title.replace(/^\d+\.\s*/, "")}
               </h2>
               <div
-                className="prose prose-gray max-w-none"
+                className="prose prose-gray max-w-none overflow-x-auto"
                 dangerouslySetInnerHTML={{ __html: section.html }}
               />
             </div>

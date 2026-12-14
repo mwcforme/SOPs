@@ -26,8 +26,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en">
       <body className="bg-[#F5F6F8] text-[#0B0F19] antialiased min-w-0">
-        <header className="bg-[#0B1029] sticky top-0 z-10">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between">
+        <header className="bg-[#0B1029] sticky top-0 z-10 w-full overflow-hidden">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between w-full">
             <Link href="/" className="shrink-0 hover:opacity-90">
               <Image
                 src="/logos/mwc-wordmark-white.svg"
