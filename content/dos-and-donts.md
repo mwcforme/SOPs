@@ -20,7 +20,7 @@ These rules apply to everyone — PCCs, VAs, contact center staff, and managers.
 
 **Never copy and paste an intake link from one contact to another. Each link belongs to one patient.**
 
-**If a patient asks for an intake form or still needs to fill one out, send it using the "New Intake" template.**
+**If a patient asks for an intake form or still needs to fill one out, send it with the "New Intake Link." You can find it in Email templates and SMS Snippets.**
 
 ## Do's and don'ts: Appointments
 
