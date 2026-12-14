@@ -65,18 +65,18 @@ export default async function SOPPage({ params }: { params: Promise<{ slug: stri
   return (
     <div className="max-w-7xl mx-auto px-6 py-8">
       {/* Breadcrumb */}
-      <Link href="/" className="text-sm text-blue-600 hover:underline mb-4 inline-block">
+      <Link href="/" className="text-sm text-[#C94F00] hover:text-[#A84200] hover:underline mb-4 inline-block">
         ← All SOPs
       </Link>
 
       {/* Header */}
-      <div className="bg-white rounded-xl border border-gray-200 p-8 mb-6">
-        <h1 className="text-2xl font-bold text-gray-900 mb-1">{sop.title}</h1>
-        {sop.subtitle && <p className="text-gray-500 mb-4">{sop.subtitle}</p>}
-        <div className="flex items-center gap-3 text-sm text-gray-400">
-          <span className="bg-gray-100 px-2.5 py-1 rounded text-gray-600 font-medium">{sop.audience}</span>
+      <div className="bg-white rounded-xl border border-[#E2E4E9] p-8 mb-6">
+        <h1 className="text-2xl font-bold text-[#0B0F19] mb-1">{sop.title}</h1>
+        {sop.subtitle && <p className="text-[#6B7280] mb-4">{sop.subtitle}</p>}
+        <div className="flex items-center gap-3 text-sm text-[#9CA3AF]">
+          <span className="bg-[#F5F6F8] px-2.5 py-1 rounded text-[#0B0F19] font-medium">{sop.audience}</span>
           <span>Updated {sop.lastUpdated}</span>
-          <span className="bg-blue-50 text-blue-700 px-2.5 py-1 rounded font-medium">{sop.category}</span>
+          <span className="bg-[#0B1029]/5 text-[#0B1029] px-2.5 py-1 rounded font-medium">{sop.category}</span>
         </div>
       </div>
 

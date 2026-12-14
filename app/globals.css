@@ -6,7 +6,7 @@
   font-weight: 600;
   margin-top: 1.5rem;
   margin-bottom: 0.5rem;
-  color: #1a1a2e;
+  color: #0B1029;
 }
 
 .sop-article p {
@@ -30,11 +30,11 @@
 
 .sop-article strong {
   font-weight: 600;
-  color: #111827;
+  color: #0B0F19;
 }
 
 .sop-article .inline-code {
-  background: #f3f4f6;
+  background: #EEF0F4;
   padding: 0.15rem 0.4rem;
   border-radius: 0.25rem;
   font-size: 0.85em;
@@ -49,20 +49,20 @@
 }
 
 .sop-article th {
-  background: #1a1a2e;
-  color: white;
+  background: #0B1029;
+  color: #FFFFFF;
   font-weight: 600;
   padding: 0.625rem 0.875rem;
   text-align: left;
 }
 
 .sop-article td {
-  border: 1px solid #e5e7eb;
+  border: 1px solid #E2E4E9;
   padding: 0.625rem 0.875rem;
 }
 
 .sop-article tr:nth-child(even) td {
-  background: #f9fafb;
+  background: #F5F6F8;
 }
 
 .sop-article em {
@@ -71,11 +71,11 @@
 }
 
 .sop-article a {
-  color: #2563eb;
+  color: #C94F00;
   text-decoration: underline;
   text-underline-offset: 2px;
 }
 
 .sop-article a:hover {
-  color: #1d4ed8;
+  color: #A84200;
 }

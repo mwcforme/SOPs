@@ -55,8 +55,8 @@ export function SOPTabs({ tabs, toc }: { tabs: Tab[]; toc: TOCItem[] }) {
       {/* Sidebar TOC */}
       <aside className="hidden lg:block w-56 shrink-0">
         <div className="sticky top-16">
-          <div className="bg-white rounded-xl border border-gray-200 p-4">
-            <h3 className="text-xs font-semibold text-gray-400 uppercase tracking-wider mb-3">On this page</h3>
+          <div className="bg-white rounded-xl border border-[#E2E4E9] p-4">
+            <h3 className="text-xs font-semibold text-[#9CA3AF] uppercase tracking-wider mb-3">On this page</h3>
             <nav className="space-y-0.5">
               {toc.map((item) => (
                 <button
@@ -64,8 +64,8 @@ export function SOPTabs({ tabs, toc }: { tabs: Tab[]; toc: TOCItem[] }) {
                   onClick={() => scrollToSection(item.id)}
                   className={`block w-full text-left text-sm py-1.5 px-2 rounded truncate transition-colors ${
                     current?.sections.some((s) => s.id === item.id)
-                      ? "text-blue-600 font-medium bg-blue-50"
-                      : "text-gray-600 hover:text-blue-600 hover:bg-gray-50"
+                      ? "text-[#C94F00] font-medium bg-[#C94F00]/5"
+                      : "text-[#6B7280] hover:text-[#C94F00] hover:bg-[#F5F6F8]"
                   }`}
                 >
                   {item.title.replace(/^\d+\.\s*/, "")}
@@ -80,19 +80,19 @@ export function SOPTabs({ tabs, toc }: { tabs: Tab[]; toc: TOCItem[] }) {
       <div className="flex-1 min-w-0">
         {/* Tab bar */}
         {tabs.length > 1 && (
-          <div className="flex gap-1 bg-white rounded-xl border border-gray-200 p-1.5 mb-6">
+          <div className="flex gap-1 bg-white rounded-xl border border-[#E2E4E9] p-1.5 mb-6">
             {tabs.map((tab) => (
               <button
                 key={tab.id}
                 onClick={() => setActiveTab(tab.id)}
                 className={`px-4 py-2 text-sm font-medium rounded-lg whitespace-nowrap transition-colors ${
                   activeTab === tab.id
-                    ? "bg-[#1a1a2e] text-white"
-                    : "text-gray-600 hover:bg-gray-100"
+                    ? "bg-[#0B1029] text-white"
+                    : "text-[#6B7280] hover:bg-[#F5F6F8]"
                 }`}
               >
                 {tab.label}
-                <span className={`ml-1.5 text-xs ${activeTab === tab.id ? "text-gray-300" : "text-gray-400"}`}>
+                <span className={`ml-1.5 text-xs ${activeTab === tab.id ? "text-white/50" : "text-[#9CA3AF]"}`}>
                   {tab.sections.length}
                 </span>
               </button>
@@ -103,8 +103,8 @@ export function SOPTabs({ tabs, toc }: { tabs: Tab[]; toc: TOCItem[] }) {
         {/* Sections */}
         <div className="space-y-6">
           {current?.sections.map((section) => (
-            <div key={section.id} id={section.id} className="bg-white rounded-xl border border-gray-200 p-8 sop-article scroll-mt-16">
-              <h2 className="text-xl font-bold text-gray-900 mb-4 pb-3 border-b border-gray-100">
+            <div key={section.id} id={section.id} className="bg-white rounded-xl border border-[#E2E4E9] p-8 sop-article scroll-mt-16">
+              <h2 className="text-xl font-bold text-[#0B0F19] mb-4 pb-3 border-b border-[#E2E4E9]">
                 {section.title.replace(/^\d+\.\s*/, "")}
               </h2>
               <div
