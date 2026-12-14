@@ -179,12 +179,23 @@ The review ask is replaced by a **service recovery task** for Rob B / Matt B.
 
 The card moves back to **Consultation Booked** automatically. The lead goes through the normal booking flow from there.
 
+### Fixing a wrong appointment
+
+If an appointment was booked incorrectly (wrong time, wrong clinic, wrong contact):
+
+1. **Mark the appointment as Invalid** first.
+2. **Delete** the invalid appointment immediately.
+3. **Create a new appointment** with the correct details — it will start with unconfirmed status.
+
+**Never cancel an incorrect appointment.** Cancelling triggers win-back texts to the patient. Invalid + delete avoids that. Only cancel when the patient explicitly asks to cancel.
+
 ## Do's and don'ts
 
 | Do | Don't |
 | --- | --- |
 | Assign leads based on **clinic location** | Don't use round-robin — ownership follows the clinic |
 | Let the system move cards between stages | Don't drag cards unless recording a visit outcome |
+| Fix wrong appointments: Invalid → Delete → Create new | Don't cancel an appointment unless the patient explicitly asks to cancel |
 | Work tasks and mark them complete | Don't leave tasks open |
 | Log every call result after every call | Don't skip the disposition — the system needs it |
 | Call within 5 minutes on new leads | Don't wait — speed to lead matters |

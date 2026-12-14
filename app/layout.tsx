@@ -17,9 +17,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className="bg-gray-50 text-gray-900 antialiased">
         <header className="bg-[#1a1a2e] text-white sticky top-0 z-10">
           <div className="max-w-7xl mx-auto px-6 py-3 flex items-center gap-8">
-            <Link href="/" className="flex items-center gap-3 hover:opacity-90 shrink-0">
-              <div className="w-8 h-8 bg-orange-500 rounded-lg flex items-center justify-center font-bold text-sm">M</div>
-              <span className="text-sm font-semibold hidden sm:inline">MWC SOPs</span>
+            <Link href="/" className="hover:opacity-90 shrink-0">
+              <span className="text-sm font-semibold">MWC SOPs</span>
             </Link>
             <nav className="flex items-center gap-1">
               <Link href="/" className="px-3 py-1.5 text-sm text-gray-300 hover:text-white hover:bg-white/10 rounded-md whitespace-nowrap">

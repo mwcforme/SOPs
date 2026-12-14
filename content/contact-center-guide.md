@@ -65,9 +65,21 @@ The J2 system handles most texts, emails, card moves and record-keeping automati
 
 **Do NOT cancel and rebook.** That sends cancellation texts to the patient.
 
+### Fixing a wrong appointment
+
+If an appointment was booked incorrectly (wrong time, wrong clinic, wrong contact):
+
+1. **Mark the appointment as Invalid** first.
+2. **Delete** the invalid appointment immediately.
+3. **Create a new appointment** with the correct details — it will start with unconfirmed status.
+
+**Never cancel an incorrect appointment.** Cancelling triggers win-back texts to the patient, which makes no sense for a booking error. Invalid + delete avoids that.
+
 ### Cancelling
 
-Only cancel when the patient truly wants to cancel. The system sends win-back texts automatically. If they can't be texted, you get a "J2 Rebook cancelled visit" task.
+**Only cancel when the patient explicitly tells you to cancel.** Never cancel on your own or to fix a mistake — use the Invalid + Delete process above instead.
+
+When a patient truly wants to cancel, the system sends win-back texts automatically. If they can't be texted, you get a "J2 Rebook cancelled visit" task.
 
 ### Opt-outs
 
@@ -171,6 +183,7 @@ Tasks are assigned to the lead's owner and are due the same day. Most come with 
 | Let the system move cards | Don't drag cards between stages (except to record the visit outcome) |
 | Fill PVO — Start Here after every visit | Don't edit system fields or tags |
 | Mark outcomes in Mission Control when the task says | Don't cancel and rebook to move a visit — edit the appointment instead |
+| Fix wrong appointments: Invalid → Delete → Create new | Don't cancel an appointment unless the patient explicitly asks to cancel |
 | Complete tasks when done | Don't send booking, reminder or reschedule texts by hand — they're automatic |
 | | Don't text anyone who opted out (STOP) |
 | | Don't change calendar settings or notifications |
