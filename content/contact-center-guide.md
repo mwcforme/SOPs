@@ -13,7 +13,7 @@ The J2 system handles most texts, emails, card moves and record-keeping automati
 ## The basics: 5 golden rules
 
 - **Let the system move cards.** The only exception is recording the visit outcome (see "How to record the outcome").
-- **Don't edit system fields.** Anything marked "System — do not edit" is managed automatically. You only fill the PVO visit-outcome fields.
+- **Don't edit system fields.** Anything marked "System — do not edit" is managed automatically. *(PVO visit-outcome fields are in progress — skip those for now.)*
 - **Work your tasks.** Every alert creates a task assigned to the lead's owner. Complete it, then mark it done.
 - **Always pick a call result.** After every call, choose a disposition. The system uses it to decide what happens next.
 - **Don't touch calendar settings.** Book, move and cancel appointments — that's it.
