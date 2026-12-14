@@ -45,15 +45,14 @@ export function getLatestVersion(): { version: number; date: string; author: str
 /** Map git author names to display names. */
 function shortName(name: string): string {
   const map: Record<string, string> = {
-    "sridez-app": "A.Ayubzai",
-    "sridez": "A.Ayubzai",
     "adib ayubzai": "A.Ayubzai",
-    "aayubzai": "A.Ayubzai",
+    "sridez-app": "A.Ayubzai",
+    "devaayubzai": "A.Ayubzai",
     "eric obrien": "E.O'Brien",
     "erobrien": "E.O'Brien",
+    "eric o'brien": "E.O'Brien",
     "hammad ullah": "H.Ullah",
     "hammad": "H.Ullah",
-    "devaayubzai": "A.Ayubzai",
   };
   const key = name.toLowerCase().trim();
   return map[key] || name;
