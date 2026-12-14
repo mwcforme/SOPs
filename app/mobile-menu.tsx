@@ -12,7 +12,7 @@ export function MobileMenu({ navItems }: { navItems: NavItem[] }) {
   const [open, setOpen] = useState(false);
 
   return (
-    <div className="md:hidden">
+    <div className="lg:hidden">
       <button
         onClick={() => setOpen(!open)}
         className="p-2 text-white/70 hover:text-white rounded-md"
