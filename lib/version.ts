@@ -18,16 +18,30 @@ export function getVersionHistory(limit = 20): VersionEntry[] {
 
     if (!log) return [];
 
-    const entries = log.split("\n").map((line, i, arr) => {
+    const all = log.split("\n").map((line) => {
       const [hash, date, author, ...msgParts] = line.split("|");
       return {
-        version: arr.length - i,
         hash: hash.replace(/"/g, ""),
         date: formatDate(date.replace(/"/g, "")),
         author: shortName(author.replace(/"/g, "")),
         message: msgParts.join("|").replace(/"/g, ""),
       };
     });
+
+    // Only show actual SOP content changes, not design/code/infra commits.
+    const DESIGN_PATTERNS = [
+      /^fix (mobile|hamburger|header|nav|layout|overflow|viewport|css|brand|emoji|grid|tab|toc|sticky)/i,
+      /^(clean up|flatten|remove|apply) .*(design|css|layout|color|logo|brand|grid|icon|responsive|menu|font)/i,
+      /^(mobile responsive|add readme|add mkdocs|next\.js site)/i,
+      /^fix git|^fix author|^update.*url/i,
+    ];
+
+    const entries = all
+      .filter((e) => !DESIGN_PATTERNS.some((p) => p.test(e.message)))
+      .map((e, i, arr) => ({
+        ...e,
+        version: arr.length - i,
+      }));
 
     return entries;
   } catch {
