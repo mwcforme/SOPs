@@ -79,28 +79,40 @@ A new patient typically moves through these stages:
 3. Pick **PVO — Outcome**: Sold, A&D, Disqualified, or No-show.
 4. Fill in the required fields that appear.
 5. Click **Save**.
-6. Mark the outcome in **Mission Control** as the "J2 Mark outcome" task says.
-7. Verify the card is in the correct stage. If it hasn't moved, drag it there.
+6. Reload the screen. The card will move to the correct stage.
+7. Open the card again and go to the **"PCC Visit Outcome"** tab. Fill in any optional fields, or fix anything you entered incorrectly, then **Save**.
 8. Mark the "J2 Mark outcome" task complete.
 
 ### Option B — Drag the card
 
-Drag the card from **Outcome Pending** to the correct outcome stage. Fill the required fields and save.
+1. Drag the card from **Outcome Pending** to the correct outcome stage.
+2. A form will show every field that outcome requires. Fill them in and click **Save**. The card will stay in the stage you dropped it in. If the required fields aren't filled, the outcome won't save and the card goes back to "Outcome Pending" on its own.
+3. For optional fields, open the card, go to the **"PCC Visit Outcome"** tab, fill them in, then **Save**.
+
+### Needs doctor review (MAR)
+
+1. Drag the card to the **"MAR"** stage.
+2. Write **Consult Notes** explaining why (at least 25 characters).
+3. **Save**.
 
 ### Which fields go with which outcome
 
-| Outcome | Required Fields |
-| --- | --- |
-| Sold | Products, terms, prices, pay type, discount, amount collected, down payment |
-| A&D | A&D Reason (and A&D Other if reason is "Others") |
-| Disqualified | Disqualified Reason: MUT or Not a fit |
-| Any outcome | Provider, Credited PCC, Consult Notes (optional but recommended) |
+- **Sold:** products, terms, prices, pay type, discount, amount collected, down payment, down payment method
+- **A&D:** A&D Reason (and A&D Other if the reason is "Others")
+- **Disqualified:** Disqualified Reason (MUT or Not a fit)
+- **MAR:** Consult Notes (at least 25 characters)
+- **Any outcome:** Provider, Credited PCC, Consult Notes (recommended)
 
 ### Made a mistake?
 
-1. Change **PVO — Outcome** to the correct answer and fix the fields.
+1. Open the card, go to the **"PCC Visit Outcome"** tab, fix the fields, then **Save**.
 2. If the card is in the wrong stage, drag it to the right one.
-3. If the wrong outcome was marked in Mission Control, correct it there too — or tell your manager.
+3. If it still looks wrong, tell your manager.
+
+### Summary
+
+- Every first-time outcome goes in the **"PVO — Start Here"** tab.
+- Optional fields and any fixes go in the **"PCC Visit Outcome"** tab.
 
 ## Reference: Tasks and notes
 

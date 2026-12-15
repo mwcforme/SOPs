@@ -117,24 +117,45 @@ The alert clears itself once they're booked or show up. You don't need to change
 
 ### Option A — The dropdown (recommended)
 
-1. Open the patient's opportunity card in the **MWC Master Pipeline**.
+1. Open the patient's card in the **MWC Master Pipeline 12/2026**.
 2. Go to **"PVO — Start Here"**.
-3. Pick **PVO — Outcome**: Sold, A&D, No-show, or Disqualified.
-4. Fill in the required fields that appear (e.g., A&D reason, Disqualified reason).
+3. Pick **PVO — Outcome**: Sold, A&D, Disqualified, or No-show.
+4. Fill in the required fields that appear.
 5. Click **Save**.
-6. Verify the card moved to the correct stage. If it didn't, drag it there.
+6. Reload the screen. The card will move to the correct stage.
+7. Open the card again and go to the **"PCC Visit Outcome"** tab. Fill in any optional fields, or fix anything you entered incorrectly, then **Save**.
+8. Mark the "J2 Mark outcome" task complete.
 
 ### Option B — Drag the card
 
-Drag the card from **Outcome Pending** to the correct outcome stage, then fill in the required fields and save.
+1. Drag the card from **Outcome Pending** to the correct outcome stage.
+2. A form will show every field that outcome requires. Fill them in and click **Save**. The card will stay in the stage you dropped it in. If the required fields aren't filled, the outcome won't save and the card goes back to "Outcome Pending" on its own.
+3. For optional fields, open the card, go to the **"PCC Visit Outcome"** tab, fill them in, then **Save**.
 
-### Optional fields
+### Needs doctor review (MAR)
 
-The "PCC Visit Outcome" section (products, price, provider, notes) is optional. Fill it in if you have the details.
+1. Drag the card to the **"MAR"** stage.
+2. Write **Consult Notes** explaining why (at least 25 characters).
+3. **Save**.
+
+### Which fields go with which outcome
+
+- **Sold:** products, terms, prices, pay type, discount, amount collected, down payment, down payment method
+- **A&D:** A&D Reason (and A&D Other if the reason is "Others")
+- **Disqualified:** Disqualified Reason (MUT or Not a fit)
+- **MAR:** Consult Notes (at least 25 characters)
+- **Any outcome:** Provider, Credited PCC, Consult Notes (recommended)
 
 ### Made a mistake?
 
-Change **PVO — Outcome** to the correct answer (or drag the card to the right stage) and save.
+1. Open the card, go to the **"PCC Visit Outcome"** tab, fix the fields, then **Save**.
+2. If the card is in the wrong stage, drag it to the right one.
+3. If it still looks wrong, tell your manager.
+
+### Summary
+
+- Every first-time outcome goes in the **"PVO — Start Here"** tab.
+- Optional fields and any fixes go in the **"PCC Visit Outcome"** tab.
 
 ### Mission Control
 
