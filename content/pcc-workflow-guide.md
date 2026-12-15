@@ -189,17 +189,17 @@ If an appointment was booked incorrectly (wrong time, wrong clinic, wrong contac
 
 **Never cancel an incorrect appointment.** Cancelling triggers win-back texts to the patient. Invalid + delete avoids that. Only cancel when the patient explicitly asks to cancel.
 
-## Reference: PCC KPIs
+## Reference: PCC KPIs (pipeline conversion)
 
-These are the numbers that show whether the pipeline is converting. Every stage — from lead to sold — has a metric.
-
-| KPI | How It's Tracked | Why It Matters |
-| --- | --- | --- |
-| **Lead → Sold rate** | Sold / new leads | Are leads becoming patients? |
-| **Book rate** | Booked / new leads | Are calls turning into visits? |
-| **Show rate** | Showed / booked | Are patients showing up? |
-| **Close rate** | Sold / showed | Is the visit converting? |
-| **Rebook rate** | Rebooked / (no-shows + cancels) | Are we winning back missed visits? |
+1. **Lead to sold rate:** the percent of leads that end up buying.
+2. **Book rate:** the percent of leads that book an appointment.
+3. **Show rate:** the percent of booked appointments where the patient shows up.
+4. **Close rate:** the percent of patients who showed up and bought.
+5. **Rebook rate:** the percent of cancels and no-shows that get booked again.
+6. **Average sale value:** the average dollar amount per sale. (Currently about $4,500.)
+7. **Same-day close rate:** the percent of sales made at the first visit, not on a come-back.
+8. **A&D rate and top reasons:** the percent of shows that don't buy, and the most common reasons why.
+9. **Payment mix:** the split between paid in full (PIF) and financed (SF, CARE, MAG).
 
 ## Do's and don'ts
 

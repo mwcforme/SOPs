@@ -178,22 +178,16 @@ Tasks are assigned to the lead's owner and are due the same day. Most come with 
 
 **FYI emails (no task):** "New booking" and "Visit moved" emails go to consult-results@menswellnesscenters.com. You'll also see GHL bell notifications for new leads and second calls.
 
-## Reference: Contact Center KPIs
+## Reference: Contact Center KPIs (individual performance)
 
-These are the numbers your team is measured on. Every action you take — calling fast, logging results, working tasks — feeds into these metrics.
-
-### Individual performance
-
-| KPI | How It's Tracked | Why It Matters |
-| --- | --- | --- |
-| **Speed to lead** | % of leads called within 5 min | Faster calls mean more bookings |
-| **Calls logged** | % of calls with a result logged same day | Unlogged calls make every number wrong |
-| **Overdue tasks** | Count of tasks past their due date | Overdue means a patient is waiting |
-| **Intake completed** | % of booked visits with intake done before the visit | Completed intake predicts a show |
-| **Outcome logged** | % of visits logged within 4 hrs | No outcome means no follow-up |
-| **Calls made** | Calls logged per VA per day (GHL call log) | Shows each VA's call volume |
-| **Connect rate** | Answered calls / calls made | Volume means little if no one picks up |
-| **Inbound text response time** | Minutes from a patient's text to the VA's reply | Patients who text are warm — slow replies lose them |
+1. **Speed to lead:** how fast a new lead gets its first call or text after coming in.
+2. **Calls logged:** how many calls were logged in GHL with a result.
+3. **Overdue tasks:** how many assigned tasks are past due. Lower is better.
+4. **Intake completed:** how many patients finished their intake before the visit.
+5. **Outcome logged:** how many calls or tasks have an outcome recorded.
+6. **Calls made:** total outbound calls.
+7. **Connect rate:** the percent of calls where you actually reached the person.
+8. **Text response time:** how fast you reply when a patient texts in.
 
 ## Do's and don'ts
 
