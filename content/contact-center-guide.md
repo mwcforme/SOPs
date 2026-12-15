@@ -132,6 +132,8 @@ The alert clears itself once they're booked or show up. You don't need to change
 2. A form will show every field that outcome requires. Fill them in and click **Save**. The card will stay in the stage you dropped it in. If the required fields aren't filled, the outcome won't save and the card goes back to "Outcome Pending" on its own.
 3. For optional fields, open the card, go to the **"PCC Visit Outcome"** tab, fill them in, then **Save**.
 
+**Correcting an outcome with Option B:** When you change the outcome for a contact whose disposition is already written (e.g., marked Sold but should be A&D), drag the card to the correct stage. You will see some old fields from the previous outcome — **ignore them**. This is a GHL display glitch. Only the fields for the new outcome matter. Fill in the required fields for the correct outcome and save.
+
 ### Needs doctor review (MAR)
 
 1. Drag the card to the **"MAR"** stage.
