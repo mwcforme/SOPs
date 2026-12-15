@@ -19,6 +19,14 @@ Anyone can report a tech issue. Add a card to the board, or email it in.
 - **Attachments and screenshots** = card attachments
 - Keep emails under **10 MB**
 
+### Good subject line examples
+
+- "Online booking page won't load after selecting Virginia Beach"
+- "HighLevel — calls dropping after 2 minutes on Richmond phones"
+- "Intake form — submit button does nothing on iPhone Safari"
+- "Printer offline at Newport News front desk"
+- "Teams — can't join video calls, error 'meeting not found'"
+
 ## How to fill out a ticket
 
 Copy this into your card or email:
