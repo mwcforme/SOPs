@@ -189,6 +189,18 @@ If an appointment was booked incorrectly (wrong time, wrong clinic, wrong contac
 
 **Never cancel an incorrect appointment.** Cancelling triggers win-back texts to the patient. Invalid + delete avoids that. Only cancel when the patient explicitly asks to cancel.
 
+## Reference: PCC KPIs
+
+These are the numbers that show whether the pipeline is converting. Every stage — from lead to sold — has a metric.
+
+| KPI | How It's Tracked | Why It Matters |
+| --- | --- | --- |
+| **Lead → Sold rate** | Sold / new leads | Are leads becoming patients? |
+| **Book rate** | Booked / new leads | Are calls turning into visits? |
+| **Show rate** | Showed / booked | Are patients showing up? |
+| **Close rate** | Sold / showed | Is the visit converting? |
+| **Rebook rate** | Rebooked / (no-shows + cancels) | Are we winning back missed visits? |
+
 ## Do's and don'ts
 
 | Do | Don't |
