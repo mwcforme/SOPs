@@ -57,6 +57,8 @@ The J2 system handles most texts, emails, card moves and record-keeping automati
 - **Reminders are automatic** — intake-form nudges, an evening-before text, and a day-of text. When the intake form is submitted, they get an "all set" message.
 - **Not confirmed?** The system sends a check-in text. If there's still no YES, you get a "J2 Call to confirm visit" task. If nobody confirms, the time slot is released and the patient is notified by text.
 
+**When you book manually** (phone booking, walk-in, rebook after a cancel), leave the appointment status as **New**. Do not set it to Confirmed — the system handles confirmation automatically.
+
 ### Rescheduling — the right way
 
 1. Open the **existing** appointment and change the date/time.

@@ -41,10 +41,23 @@ After every call, pick the disposition that matches. The system uses it to decid
 
 **Pick one after every call.** The system routes the lead based on your choice — skipping this breaks the follow-up flow.
 
+## Important: Manually created appointments must be set to "New"
+
+**When you book an appointment for a patient directly in GHL** (phone booking, walk-in, rebook after a cancel), leave the status as **New**. Do not change it to Confirmed.
+
+The system handles confirmation automatically:
+
+- **Appointments 24+ hours out:** the patient gets a "Reply YES" text
+- **Appointments within 24 hours:** confirmed automatically by the system
+- **Intake completion** also confirms the appointment
+
+**If you manually set it to Confirmed,** the patient skips the confirmation flow — they never get the confirmation text, and the system has no record of how they confirmed.
+
 ## Do's and don'ts: Appointments
 
 | Do | Don't |
 | --- | --- |
+| Leave manually created appointments as **New** | Don't manually set appointments to Confirmed — the system handles it |
 | Book on the patient's **clinic calendar** (Richmond, Newport News, or Virginia Beach) | Don't book on the wrong clinic's calendar |
 | Reschedule by **editing the existing appointment** (change date/time, save) | Don't cancel and rebook — that sends cancellation texts to the patient |
 | Fix a wrong appointment: **Invalid → Delete → Create new** | Don't cancel an incorrect appointment — cancelling triggers win-back texts |
