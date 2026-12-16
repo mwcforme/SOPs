@@ -240,11 +240,11 @@ Your notes are the PCC's preparation. When the PCC opens that card before the vi
 
 When you create a task on the opportunity card, give it a clear title, a due date, and a description with enough context that someone else could pick it up.
 
-**Good task** — clear title, specific description, due date set:
+**Good task** — clear title, specific description, due date set. Example description: *"Lead is interested in TRT. Reach out to find a time that works for them and get them scheduled for a consultation."*
 
 ![Good task example](/images/cc-guide/goodtask.png)
 
-**Bad task** — vague description, no context. If someone else picks this up, they don't know what to do:
+**Bad task** — vague description, no context. Example description: *"Follow up"* — if someone else picks this up, they don't know who to call, why, or what the lead is interested in:
 
 ![Bad task example](/images/cc-guide/badtask.png)
 
