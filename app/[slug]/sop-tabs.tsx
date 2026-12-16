@@ -13,7 +13,8 @@ interface TOCItem {
   title: string;
 }
 
-export function SOPTabs({ tabs, toc }: { tabs: Tab[]; toc: TOCItem[] }) {
+export function SOPTabs({ tabs, toc, changedSections, sopBadge }: { tabs: Tab[]; toc: TOCItem[]; changedSections?: Set<string>; sopBadge?: string | null }) {
+  const changed = changedSections ?? new Set<string>();
   const [activeTab, setActiveTab] = useState(tabs[0]?.id ?? "all");
   const current = tabs.find((t) => t.id === activeTab) ?? tabs[0];
 
@@ -65,6 +66,11 @@ export function SOPTabs({ tabs, toc }: { tabs: Tab[]; toc: TOCItem[] }) {
                   }`}
                 >
                   {item.title.replace(/^\d+\.\s*/, "")}
+                  {changed.has(item.id) && (
+                    <span className={`ml-1.5 text-[9px] font-bold uppercase px-1.5 py-0.5 rounded ${sopBadge === "new" ? "bg-[#C94F00] text-white" : "bg-[#0B1029] text-white"}`}>
+                      {sopBadge === "new" ? "new" : "updated"}
+                    </span>
+                  )}
                 </button>
               ))}
             </nav>
@@ -102,8 +108,13 @@ export function SOPTabs({ tabs, toc }: { tabs: Tab[]; toc: TOCItem[] }) {
         <div className="space-y-4 sm:space-y-6">
           {current?.sections.map((section) => (
             <div key={section.id} id={section.id} className="bg-white rounded-xl border border-[#E2E4E9] p-4 sm:p-8 sop-article scroll-mt-16">
-              <h2 className="text-lg sm:text-xl font-bold text-[#0B0F19] mb-3 sm:mb-4 pb-3 border-b border-[#E2E4E9]">
+              <h2 className="text-lg sm:text-xl font-bold text-[#0B0F19] mb-3 sm:mb-4 pb-3 border-b border-[#E2E4E9] flex items-center gap-2 flex-wrap">
                 {section.title.replace(/^\d+\.\s*/, "")}
+                {changed.has(section.id) && (
+                  <span className={`text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded ${sopBadge === "new" ? "bg-[#C94F00] text-white" : "bg-[#0B1029] text-white"}`}>
+                    {sopBadge === "new" ? "new" : "updated"}
+                  </span>
+                )}
               </h2>
               <div
                 className="prose prose-gray max-w-none overflow-x-auto"

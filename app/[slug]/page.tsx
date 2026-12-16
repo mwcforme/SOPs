@@ -2,7 +2,7 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import { getAllSOPs, getSOPBySlug } from "@/lib/get-sops";
 import { renderMarkdown } from "@/lib/markdown";
-import { getBadge } from "@/lib/badges";
+import { getBadge, getChangedSections } from "@/lib/badges";
 import { SOPTabs } from "./sop-tabs";
 
 export function generateStaticParams() {
@@ -25,6 +25,7 @@ export default async function SOPPage({ params }: { params: Promise<{ slug: stri
   const sop = getSOPBySlug(slug);
   if (!sop) notFound();
   const badge = getBadge(slug);
+  const changedSections = getChangedSections(slug);
 
   const grouped = new Map<string, { id: string; title: string; html: string }[]>();
   for (const section of sop.sections) {
@@ -81,7 +82,7 @@ export default async function SOPPage({ params }: { params: Promise<{ slug: stri
         </div>
       </div>
 
-      <SOPTabs tabs={tabs} toc={toc} />
+      <SOPTabs tabs={tabs} toc={toc} changedSections={changedSections} sopBadge={badge} />
     </div>
   );
 }
