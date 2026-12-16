@@ -290,6 +290,33 @@ The contact page has several tabs that help you track everything about a person.
 
 ![Contact page Conversations](/images/cc-guide/AdvancedFilters.png)
 
+**Activity tab** — the full history of everything that's happened to this contact behind the scenes. It's a read-only log — you can't change anything from here.
+
+![Contact page Activity tab](/images/cc-guide/contactpage-activity-tab.png)
+
+Each entry shows:
+- **What changed:** tags added or removed, opportunity stage moves, status or value changes, appointments, and so on
+- **Who or what did it:** a staff member, or an automation (the blue link, like "05. Clinic Appt Outcome")
+- **When it happened:** the date and time on the right
+
+You can narrow it down with the filters at the top:
+- **Duration:** pick a date range
+- **Activity:** show only certain types of changes
+- **Users:** show only changes made by a certain person
+
+Click the arrow on any entry to see more detail. Click **Refresh** to load the newest changes.
+
+**Tip:** Use this tab when you need to know why something changed — like why an opportunity moved to Lost or who cancelled an appointment.
+
+The conversation icon dropdown (top right of the contact's conversation area) filters what shows in their timeline. It doesn't delete or change anything — it only controls what you see:
+- **All:** shows everything, both messages and activity
+- **Conversations:** shows only texts, emails, and calls with the patient
+- **Activities:** shows only system updates, like appointments booked or cancelled and opportunity changes
+
+You can also narrow it down to one type, like Email, Internal Comment, Appointments, Opportunities, or Payments.
+
+**Tip:** If the timeline looks empty or something seems missing, check this dropdown and set it back to "All".
+
 Use the **filter dropdown** to narrow by type — conversations, activities, calls, emails, appointments, opportunities, and more:
 
 ![Conversation filter dropdown](/images/cc-guide/conversation-icon-dropdown.png)
