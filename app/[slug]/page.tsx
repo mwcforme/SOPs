@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import { getAllSOPs, getSOPBySlug } from "@/lib/get-sops";
 import { renderMarkdown } from "@/lib/markdown";
+import { getBadge } from "@/lib/badges";
 import { SOPTabs } from "./sop-tabs";
 
 export function generateStaticParams() {
@@ -23,6 +24,7 @@ export default async function SOPPage({ params }: { params: Promise<{ slug: stri
   const { slug } = await params;
   const sop = getSOPBySlug(slug);
   if (!sop) notFound();
+  const badge = getBadge(slug);
 
   const grouped = new Map<string, { id: string; title: string; html: string }[]>();
   for (const section of sop.sections) {
@@ -64,7 +66,12 @@ export default async function SOPPage({ params }: { params: Promise<{ slug: stri
         ← All SOPs
       </Link>
 
-      <div className="bg-white rounded-xl border border-[#E2E4E9] p-4 sm:p-8 mb-4 sm:mb-6">
+      <div className="bg-white rounded-xl border border-[#E2E4E9] p-4 sm:p-8 mb-4 sm:mb-6 relative">
+        {badge && (
+          <span className={`absolute top-4 right-4 text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded ${badge === "new" ? "bg-[#C94F00] text-white" : "bg-[#0B1029] text-white"}`}>
+            {badge}
+          </span>
+        )}
         <h1 className="text-xl sm:text-2xl font-bold text-[#0B0F19] mb-1">{sop.title}</h1>
         {sop.subtitle && <p className="text-sm sm:text-base text-[#6B7280] mb-3 sm:mb-4">{sop.subtitle}</p>}
         <div className="flex flex-wrap items-center gap-2 sm:gap-3 text-xs sm:text-sm text-[#9CA3AF]">
