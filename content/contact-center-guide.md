@@ -272,7 +272,7 @@ The contact page has several tabs that help you track everything about a person.
 
 **Notes tab** — this is where you log additional notes about the contact. Use it for anything that doesn't belong on the opportunity card: general observations, preferences, special requests, or follow-up reminders. Notes here stay with the person across all their opportunities.
 
-![Contact page Notes tab](/images/cc-guide/contactpage-task-tab.png)
+![Contact page Notes tab](/images/cc-guide/contactpage-note-tab.png)
 
 **Opportunities tab** — shows all opportunity cards associated with this contact and which pipeline and stage they're in. Use it to quickly check if the contact already has an active card.
 
@@ -290,13 +290,19 @@ The contact page has several tabs that help you track everything about a person.
 
 ![Contact page Conversations](/images/cc-guide/AdvancedFilters.png)
 
-Use the **filter dropdown** to narrow by type — conversations, activities, calls, emails, appointments, opportunities, and more.
+Use the **filter dropdown** to narrow by type — conversations, activities, calls, emails, appointments, opportunities, and more:
 
-Use the **search bar** to find specific messages or events in the conversation history.
+![Conversation filter dropdown](/images/cc-guide/conversation-icon-dropdown.png)
+
+Use the **search bar** to find specific messages or events in the conversation history:
+
+![Conversation search](/images/cc-guide/conversationsearch-contactpage.png)
 
 Use the **phone icon** to call the contact directly from the contact page.
 
 **DND (Do Not Disturb)** — check this tab to see which channels the contact has opted out of. It's very important we obey these preferences. If a channel is checked, do not contact them on that channel.
+
+![DND channels on contact page](/images/cc-guide/DND-channels-contactpage.png)
 
 ### Opportunity views: Kanban vs Table
 
