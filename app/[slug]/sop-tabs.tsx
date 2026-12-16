@@ -50,7 +50,7 @@ export function SOPTabs({ tabs, toc, changedSections, sopBadge }: { tabs: Tab[];
   return (
     <div className="flex gap-6">
       {/* Sidebar TOC — desktop only */}
-      <aside className="hidden lg:block w-56 shrink-0">
+      <aside className="hidden lg:block w-64 shrink-0">
         <div className="sticky top-16">
           <div className="bg-white rounded-xl border border-[#E2E4E9] p-4">
             <h3 className="text-xs font-semibold text-[#9CA3AF] uppercase tracking-wider mb-3">On this page</h3>
@@ -59,7 +59,7 @@ export function SOPTabs({ tabs, toc, changedSections, sopBadge }: { tabs: Tab[];
                 <button
                   key={item.id}
                   onClick={() => scrollToSection(item.id)}
-                  className={`block w-full text-left text-sm py-1.5 px-2 rounded truncate transition-colors ${
+                  className={`block w-full text-left text-sm py-1.5 px-2 rounded transition-colors text-wrap ${
                     current?.sections.some((s) => s.id === item.id)
                       ? "text-[#C94F00] font-medium bg-[#C94F00]/5"
                       : "text-[#6B7280] hover:text-[#C94F00] hover:bg-[#F5F6F8]"
