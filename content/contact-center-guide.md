@@ -203,6 +203,121 @@ Tasks are assigned to the lead's owner and are due the same day. Most come with 
 
 **FYI emails (no task):** "New booking" and "Visit moved" emails go to consult-results@menswellnesscenters.com. You'll also see GHL bell notifications for new leads and second calls.
 
+## Best practices for the Contact Center
+
+Your job is to be the first point of contact. You call, text, email, and get the lead ready for their visit. The PCC closes the deal — but they can only do that if you've done your part first.
+
+### Work your stages
+
+Your focus is **New Lead** and **SDR Outreach Started**. Every card sitting in these stages is a person waiting to hear from you.
+
+![Pipeline stages: New Lead, SDR Outreach Started, Contacted](/images/cc-guide/3stages-newlead-sdroutreach-contacted.png)
+
+- **New Lead** — nobody has reached out yet. This is your highest priority. Call within **5 minutes** during open hours. If you can't call, send a text. Speed matters.
+- **SDR Outreach Started** — you called but didn't reach them. Keep following up. Call again, text, email. Don't let them sit here without activity.
+
+### Make the first call count
+
+Call new leads right away. Introduce yourself, find out what they're looking for, and answer their questions. Your goal: get them booked on the right clinic's calendar.
+
+**After every call, pick a call result. No exceptions.** The system uses your call result to decide what happens next. If you skip it, the follow-up breaks.
+
+### Leave good notes
+
+After every call, leave a note on the opportunity card. Write what you talked about, what the lead's concerns are, what they're interested in, and anything the PCC needs to know.
+
+**Good note** — includes what they're interested in, their concerns, clinic preference, and what was booked:
+
+![Good note example](/images/cc-guide/Goodnote.png)
+
+**Bad note** — no context, no details, the PCC has nothing to work with:
+
+![Bad note example](/images/cc-guide/badnote.png)
+
+Your notes are the PCC's preparation. When the PCC opens that card before the visit, your notes are what they read. The better your notes, the more prepared the PCC is, and the better the visit goes.
+
+### How to create good tasks
+
+When you create a task on the opportunity card, give it a clear title, a due date, and a description with enough context that someone else could pick it up.
+
+**Good task** — clear title, specific description, due date set:
+
+![Good task example](/images/cc-guide/goodtask.png)
+
+**Bad task** — vague description, no context. If someone else picks this up, they don't know what to do:
+
+![Bad task example](/images/cc-guide/badtask.png)
+
+**Rule:** If someone else is picking up this task for you, the more details the better.
+
+### Message the assigned PCC
+
+Every lead has an owner — the PCC assigned based on the contact's preferred location. Richmond leads go to Richmond PCCs. Newport News leads go to Newport News PCCs. Virginia Beach leads go to Virginia Beach PCCs.
+
+When you book a visit or when something important happens, message the assigned PCC directly:
+
+*"Hey, I just booked Rob for Thursday at 2 PM at Richmond. He's interested in TRT, main concern is cost, asked about financing. Notes are on the card."*
+
+Don't assume the PCC will check the card on their own. A quick message makes sure nothing falls through the cracks.
+
+### Send texts and emails that help
+
+Keep messages short, friendly, and helpful. Answer their question. Confirm their appointment. Remind them about the intake form. **Don't send anything the system already sends** — booking confirmations, reminders, and intake nudges go out automatically.
+
+If a lead texts back, reply within **15 minutes** during open hours. Patients who text are warm leads. A slow reply loses them.
+
+### Know the contact page
+
+The contact page has several tabs that help you track everything about a person. Here's what each one is for:
+
+**Notes tab** — this is where you log additional notes about the contact. Use it for anything that doesn't belong on the opportunity card: general observations, preferences, special requests, or follow-up reminders. Notes here stay with the person across all their opportunities.
+
+![Contact page Notes tab](/images/cc-guide/contactpage-task-tab.png)
+
+**Opportunities tab** — shows all opportunity cards associated with this contact and which pipeline and stage they're in. Use it to quickly check if the contact already has an active card.
+
+![Contact page Opportunities tab](/images/cc-guide/contactpage-oppsTab.png)
+
+**Tasks tab** — just like the opportunity card, you can track and create tasks here. Tasks created on the contact page are associated with the person, not a specific opportunity.
+
+![Contact page Tasks tab](/images/cc-guide/contactpage-task-tab.png)
+
+**Appointments tab** — shows all upcoming and past appointments for this contact. Check here before booking to avoid duplicates.
+
+![Contact page Appointments tab](/images/cc-guide/contactpage-Appointment-View.png)
+
+**Conversations tab** — shows all inbound and outbound communication: phone calls, emails, SMS, plus opportunity stage changes. This is your full history with the contact.
+
+![Contact page Conversations](/images/cc-guide/AdvancedFilters.png)
+
+Use the **filter dropdown** to narrow by type — conversations, activities, calls, emails, appointments, opportunities, and more.
+
+Use the **search bar** to find specific messages or events in the conversation history.
+
+Use the **phone icon** to call the contact directly from the contact page.
+
+**DND (Do Not Disturb)** — check this tab to see which channels the contact has opted out of. It's very important we obey these preferences. If a channel is checked, do not contact them on that channel.
+
+### Opportunity views: Kanban vs Table
+
+You can view opportunity cards in two ways:
+
+**Kanban view** — the default board view with columns for each stage. Drag cards between stages.
+
+![Kanban view](/images/cc-guide/kanbanview-opporutntiy.png)
+
+**Table view** — a spreadsheet-style list with columns for name, contact, stage, value, status, owner, tags, and dates. Good for filtering and sorting large lists.
+
+![Table view](/images/cc-guide/tableview.png)
+
+Switch between them using the view toggle icons in the top right of the Opportunities page.
+
+### The golden rule
+
+You are the bridge between the lead and the PCC. Every call you make, every note you leave, every message you send to the PCC — that's what turns a cold lead into a booked visit and a booked visit into a sale.
+
+**Speed. Notes. Communication.** That's what sets a great contact center team apart.
+
 ## Reference: Contact Center KPIs (individual performance)
 
 1. **Speed to lead:** how fast a new lead gets its first call or text after coming in.
