@@ -277,7 +277,7 @@ The contact page has several tabs that help you track everything about a person:
 
 **Conversations tab** — shows all inbound and outbound communication: phone calls, emails, SMS, plus opportunity stage changes. This is your full history with the contact.
 
-![Contact page Conversations](/images/cc-guide/AdvancedFilters.png)
+![Contact page Conversations](/images/cc-guide/conversationsearch-contactpage.png)
 
 **Activity tab** — the full history of everything that's happened to this contact behind the scenes. It's a read-only log. Use it when you need to know why something changed — like why an opportunity moved to Lost or who cancelled an appointment.
 
@@ -287,9 +287,7 @@ Use the **filter dropdown** to narrow by type — conversations, activities, cal
 
 ![Conversation filter dropdown](/images/cc-guide/conversation-icon-dropdown.png)
 
-Use the **search bar** to find specific messages or events in the conversation history:
-
-![Conversation search](/images/cc-guide/conversationsearch-contactpage.png)
+Use the **search bar** to find specific messages or events in the conversation history.
 
 **DND (Do Not Disturb)** — check this tab to see which channels the contact has opted out of. It's very important we obey these preferences. If a channel is checked, do not contact them on that channel.
 
@@ -308,6 +306,22 @@ You can view opportunity cards in two ways:
 ![Table view](/images/cc-guide/tableview.png)
 
 Switch between them using the view toggle icons in the top right of the Opportunities page.
+
+### Advanced filters
+
+The **Advanced filters** panel lets you filter opportunity cards by any field — owner, status, pipeline, stage, source, tags, value, dates, and more. Click **Advanced filters** at the top of the Opportunities page to open it.
+
+![Advanced filters panel](/images/cc-guide/AdvancedFilters.png)
+
+Use advanced filters to:
+
+- **Find your leads:** filter by Owner to see only your assigned opportunities
+- **Check a stage:** filter by Stage to see everyone in "Outcome Pending" or "No Show"
+- **Track follow-ups:** filter by Last stage change date to find cards that haven't moved recently
+- **Find lost opportunities:** filter by Status = Lost and Lost reason to review why leads dropped off
+- **Search by tags:** filter by Primary contact's tags to find contacts with specific markers
+
+**Tip:** You can combine multiple filters. For example, filter by Owner = you + Stage = SDR Outreach Started to see only your leads that need follow-up. Click the X to remove a filter, or clear all to reset.
 
 ## Do's and don'ts
 
