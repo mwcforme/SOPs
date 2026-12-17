@@ -203,35 +203,111 @@ If an appointment was booked incorrectly (wrong time, wrong clinic, wrong contac
 
 ## Best practices: Notes, tasks, and communication
 
-**Leave good notes — on both the opportunity card and the contact page**
+### Leave good notes
 
-Every time you interact with a lead, leave a note. You can add notes in two places:
+After every visit or call, leave a note on the opportunity card. Write what happened, what the patient decided, their concerns, and anything the contact center needs for follow-up.
 
-- **Opportunity card → Notes tab:** Use this for notes specific to the visit or the sales journey — what happened during a call, what the lead is interested in, their concerns, pricing questions, what was discussed.
-- **Contact page → Notes tab:** Use this for general information about the person that carries across all opportunities — preferred contact time, language preference, family member who referred them, previous experience at another clinic.
+**Good note** — includes what happened at the visit, the outcome, and next steps:
+
+![Good note example](/images/cc-guide/Goodnote.png)
+
+**Bad note** — no context, no details. The contact center has nothing to work with for follow-up:
+
+![Bad note example](/images/cc-guide/badnote.png)
+
+Your notes are the contact center's guide for follow-up. When a VA opens that card to make a callback or rebook, your notes are what they read. The better your notes, the better the follow-up goes.
+
+You can add notes in two places:
+
+- **Opportunity card → Notes tab:** Use this for notes specific to the visit or the sales journey — what happened during the consult, what was discussed, the outcome, pricing details.
+- **Contact page → Notes tab:** Use this for general information about the person that carries across all opportunities — preferred contact time, language preference, family member who referred them, medical concerns mentioned.
+
+![Contact page Notes tab](/images/cc-guide/contactpage-note-tab.png)
 
 The opportunity card is a shortcut — it's where most daily notes go. But the contact page is the long-term record. Good notes in both places set you up for success in lead management and help your peers when they pick up where you left off.
 
-**Create tasks for yourself and others**
+### How to create good tasks
 
-Tasks keep you aware of what you need to do next. After every call, ask yourself: *"What's the next step?"* Then create a task for it.
+When you create a task on the opportunity card, give it a clear title, a due date, and a description with enough context that someone else could pick it up.
+
+**Good task** — clear title, specific description, due date set. Example description: *"Lead is interested in TRT. Reach out to find a time that works for them and get them scheduled for a consultation."*
+
+![Good task example](/images/cc-guide/goodtask.png)
+
+**Bad task** — vague description, no context. Example description: *"Follow up"* — if someone else picks this up, they don't know who to call, why, or what the lead is interested in:
+
+![Bad task example](/images/cc-guide/badtask.png)
+
+**Rule:** If someone else is picking up this task for you, the more details the better.
+
+Task examples for PCCs:
 
 - **For yourself:** "Call Rob back Thursday at 10 AM — he's checking with his wife about the schedule."
-- **For a peer:** "Ashley — Rob prefers Newport News but his insurance question needs a manager. Due today."
 - **For the contact center:** "D'Sean — Rob called back, wants to reschedule from Friday to Monday. Notes on the card."
+- **For another PCC:** "Ashley — Rob's renewal is due, he prefers Newport News. Last visit notes on the card."
 
 Always include: **who** needs to do it, **what** they need to do, **why** (the context), and **when** it's due. A task with no due date gets forgotten. A task with no context gets ignored.
 
-**Communicate with your peers**
+### Communicate with your peers
 
-PCCs and contact center members share leads. When something changes — a lead books, cancels, reschedules, has a concern, or moves to a new stage — tell the people who need to know.
+PCCs and contact center members share leads. When something changes — a visit outcome is recorded, a patient has a concern, a card moves stages — tell the people who need to know.
 
 - **When an outcome is recorded:** Make sure the contact center knows so follow-up tasks get completed.
-- **When a lead has a concern:** Note it on the card AND message the contact center so they can adjust their follow-up.
+- **When a patient has a concern:** Note it on the card AND message the contact center so they can adjust their follow-up.
 - **When a lead is shared between centers:** Make sure the receiving team has the full picture — not just a name, but what stage the lead is in, what's been tried, and what needs to happen next.
 - **When something looks wrong:** If a card is in the wrong stage, an outcome is missing, or a task was missed — flag it. Don't wait.
 
 The goal: **no one should ever open a card and wonder what's going on.** Your notes, tasks, and messages are what make that possible.
+
+### Know the contact page
+
+The contact page has several tabs that help you track everything about a person:
+
+**Opportunities tab** — shows all opportunity cards associated with this contact and which pipeline and stage they're in. Use it to quickly check if the contact already has an active card.
+
+![Contact page Opportunities tab](/images/cc-guide/contactpage-oppsTab.png)
+
+**Tasks tab** — just like the opportunity card, you can track and create tasks here. Tasks created on the contact page are associated with the person, not a specific opportunity.
+
+![Contact page Tasks tab](/images/cc-guide/contactpage-task-tab.png)
+
+**Appointments tab** — shows all upcoming and past appointments for this contact. Check here before the visit to review their history.
+
+![Contact page Appointments tab](/images/cc-guide/contactpage-Appointment-View.png)
+
+**Conversations tab** — shows all inbound and outbound communication: phone calls, emails, SMS, plus opportunity stage changes. This is your full history with the contact.
+
+![Contact page Conversations](/images/cc-guide/AdvancedFilters.png)
+
+**Activity tab** — the full history of everything that's happened to this contact behind the scenes. It's a read-only log. Use it when you need to know why something changed — like why an opportunity moved to Lost or who cancelled an appointment.
+
+![Contact page Activity tab](/images/cc-guide/contactpage-activity-tab.png)
+
+Use the **filter dropdown** to narrow by type — conversations, activities, calls, emails, appointments, opportunities, and more:
+
+![Conversation filter dropdown](/images/cc-guide/conversation-icon-dropdown.png)
+
+Use the **search bar** to find specific messages or events in the conversation history:
+
+![Conversation search](/images/cc-guide/conversationsearch-contactpage.png)
+
+**DND (Do Not Disturb)** — check this tab to see which channels the contact has opted out of. It's very important we obey these preferences. If a channel is checked, do not contact them on that channel.
+
+![DND channels on contact page](/images/cc-guide/DND-channels-contactpage.png)
+
+### Opportunity views: Kanban vs Table
+
+You can view opportunity cards in two ways:
+
+**Kanban view** — the default board view with columns for each stage. Drag cards between stages.
+
+![Kanban view](/images/cc-guide/kanbanview-opporutntiy.png)
+
+**Table view** — a spreadsheet-style list with columns for name, contact, stage, value, status, owner, tags, and dates. Good for filtering and sorting large lists.
+
+![Table view](/images/cc-guide/tableview.png)
+
+Switch between them using the view toggle icons in the top right of the Opportunities page.
 
 ## Do's and don'ts
 
