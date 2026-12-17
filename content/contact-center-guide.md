@@ -345,6 +345,38 @@ You can view opportunity cards in two ways:
 
 Switch between them using the view toggle icons in the top right of the Opportunities page.
 
+### Notes, tasks, and communication
+
+**Leave good notes — on both the opportunity card and the contact page**
+
+Every time you interact with a lead, leave a note. You can add notes in two places:
+
+- **Opportunity card → Notes tab:** Use this for notes specific to the visit or the sales journey — what happened during a call, what the lead is interested in, their concerns, pricing questions, what was discussed.
+- **Contact page → Notes tab:** Use this for general information about the person that carries across all opportunities — preferred contact time, language preference, family member who referred them, previous experience at another clinic.
+
+The opportunity card is a shortcut — it's where most daily notes go. But the contact page is the long-term record. Good notes in both places set you up for success in lead management and help your peers when they pick up where you left off.
+
+**Create tasks for yourself and others**
+
+Tasks keep you aware of what you need to do next. After every call, ask yourself: *"What's the next step?"* Then create a task for it.
+
+- **For yourself:** "Call Rob back Thursday at 10 AM — he's checking with his wife about the schedule."
+- **For a peer:** "Ashley — Rob prefers Newport News but his insurance question needs a manager. Due today."
+- **For the PCC:** "Ryan — Rob booked for Friday 2 PM Richmond. Interested in TRT, concerned about cost, asked about financing. Notes on the card."
+
+Always include: **who** needs to do it, **what** they need to do, **why** (the context), and **when** it's due. A task with no due date gets forgotten. A task with no context gets ignored.
+
+**Communicate with your peers**
+
+Contact center members and PCCs share leads. When something changes — a lead books, cancels, reschedules, has a concern, or moves to a new stage — tell the people who need to know.
+
+- **When you book a lead:** Message the assigned PCC with the visit details and what you learned on the call.
+- **When a lead has a concern:** Note it on the card AND message the PCC so they can prepare.
+- **When an outcome needs attention:** If a visit happened and the outcome isn't recorded, flag it. Don't wait for the system to create a task.
+- **When a lead is shared between centers:** Make sure the receiving PCC has the full picture — not just a name, but what stage the lead is in, what's been tried, and what needs to happen next.
+
+The goal: **no one should ever open a card and wonder what's going on.** Your notes, tasks, and messages are what make that possible.
+
 ### The golden rule
 
 You are the bridge between the lead and the PCC. Every call you make, every note you leave, every message you send to the PCC — that's what turns a cold lead into a booked visit and a booked visit into a sale.

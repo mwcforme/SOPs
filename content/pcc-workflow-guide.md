@@ -201,6 +201,38 @@ If an appointment was booked incorrectly (wrong time, wrong clinic, wrong contac
 8. **A&D rate and top reasons:** the percent of shows that don't buy, and the most common reasons why.
 9. **Payment mix:** the split between paid in full (PIF) and financed (SF, CARE, MAG).
 
+## Best practices: Notes, tasks, and communication
+
+**Leave good notes — on both the opportunity card and the contact page**
+
+Every time you interact with a lead, leave a note. You can add notes in two places:
+
+- **Opportunity card → Notes tab:** Use this for notes specific to the visit or the sales journey — what happened during a call, what the lead is interested in, their concerns, pricing questions, what was discussed.
+- **Contact page → Notes tab:** Use this for general information about the person that carries across all opportunities — preferred contact time, language preference, family member who referred them, previous experience at another clinic.
+
+The opportunity card is a shortcut — it's where most daily notes go. But the contact page is the long-term record. Good notes in both places set you up for success in lead management and help your peers when they pick up where you left off.
+
+**Create tasks for yourself and others**
+
+Tasks keep you aware of what you need to do next. After every call, ask yourself: *"What's the next step?"* Then create a task for it.
+
+- **For yourself:** "Call Rob back Thursday at 10 AM — he's checking with his wife about the schedule."
+- **For a peer:** "Ashley — Rob prefers Newport News but his insurance question needs a manager. Due today."
+- **For the contact center:** "D'Sean — Rob called back, wants to reschedule from Friday to Monday. Notes on the card."
+
+Always include: **who** needs to do it, **what** they need to do, **why** (the context), and **when** it's due. A task with no due date gets forgotten. A task with no context gets ignored.
+
+**Communicate with your peers**
+
+PCCs and contact center members share leads. When something changes — a lead books, cancels, reschedules, has a concern, or moves to a new stage — tell the people who need to know.
+
+- **When an outcome is recorded:** Make sure the contact center knows so follow-up tasks get completed.
+- **When a lead has a concern:** Note it on the card AND message the contact center so they can adjust their follow-up.
+- **When a lead is shared between centers:** Make sure the receiving team has the full picture — not just a name, but what stage the lead is in, what's been tried, and what needs to happen next.
+- **When something looks wrong:** If a card is in the wrong stage, an outcome is missing, or a task was missed — flag it. Don't wait.
+
+The goal: **no one should ever open a card and wonder what's going on.** Your notes, tasks, and messages are what make that possible.
+
 ## Do's and don'ts
 
 | Do | Don't |
