@@ -130,6 +130,7 @@ A new patient typically moves through these stages:
 
 | Do | Don't |
 | --- | --- |
+| Book renewals on the **MWC Renewal** calendar | Don't book renewals on the regular clinic calendars (Book in Richmond/Newport News/Virginia Beach) |
 | Let the system create and move cards | Don't create cards by hand — it makes duplicates |
 | Fill **PVO — Start Here** after every visit | Don't delete cards, even old or lost ones |
 | Mark outcomes in Mission Control when the task says | Don't edit Stage, Status, Visit Location, Sale Type, or System sections |

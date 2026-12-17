@@ -349,10 +349,26 @@ Use advanced filters to:
 
 **Tip:** You can combine multiple filters. For example, filter by Owner = you + Stage = SDR Outreach Started to see only your leads that need follow-up. Click the X to remove a filter, or clear all to reset.
 
+### Renewal appointments: use the right calendar
+
+**All renewal appointments must be booked on the MWC Renewal calendar — not the regular clinic calendars.**
+
+| Calendar | Use For |
+| --- | --- |
+| Book in Richmond | **New patients only** |
+| Book in Newport News | **New patients only** |
+| Book in Virginia Beach | **New patients only** |
+| **MWC Renewal** | **All renewals — existing members rebooking** |
+
+If you book a renewal on a regular clinic calendar, the system treats it as a new patient. The wrong texts go out, the wrong workflows fire, and the opportunity card won't track it correctly.
+
+**How to tell if it's a renewal:** If you're not sure whether a patient is a new lead or a renewal, ask Rob, Matt, or the lead owner before booking. They can confirm which type of appointment it is — New or Renewal.
+
 ## Do's and don'ts
 
 | Do | Don't |
 | --- | --- |
+| Book renewals on the **MWC Renewal** calendar | Don't book renewals on the regular clinic calendars |
 | Assign leads based on **clinic location** | Don't use round-robin — ownership follows the clinic |
 | Let the system move cards between stages | Don't drag cards unless recording a visit outcome |
 | Fix wrong appointments: Invalid → Delete → Create new | Don't cancel an appointment unless the patient explicitly asks to cancel |

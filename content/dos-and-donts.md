@@ -58,6 +58,7 @@ The system handles confirmation automatically:
 | Do | Don't |
 | --- | --- |
 | Leave manually created appointments as **New** | Don't manually set appointments to Confirmed — the system handles it |
+| Book renewals on the **MWC Renewal** calendar | Don't book renewals on the regular clinic calendars — the system treats them as new patients |
 | Book on the patient's **clinic calendar** (Richmond, Newport News, or Virginia Beach) | Don't book on the wrong clinic's calendar |
 | Reschedule by **editing the existing appointment** (change date/time, save) | Don't cancel and rebook — that sends cancellation texts to the patient |
 | Fix a wrong appointment: **Invalid → Delete → Create new** | Don't cancel an incorrect appointment — cancelling triggers win-back texts |

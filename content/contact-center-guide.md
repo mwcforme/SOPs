@@ -421,10 +421,26 @@ Switch between them using the view toggle icons in the top right of the Opportun
 7. **Connect rate:** the percent of calls where you actually reached the person.
 8. **Text response time:** how fast you reply when a patient texts in.
 
+### Renewal appointments: use the right calendar
+
+**All renewal appointments must be booked on the MWC Renewal calendar — not the regular clinic calendars.**
+
+| Calendar | Use For |
+| --- | --- |
+| Book in Richmond | **New patients only** |
+| Book in Newport News | **New patients only** |
+| Book in Virginia Beach | **New patients only** |
+| **MWC Renewal** | **All renewals — existing members rebooking** |
+
+If you book a renewal on a regular clinic calendar, the system treats it as a new patient. The wrong texts go out, the wrong workflows fire, and the opportunity card won't track it correctly.
+
+**How to tell if it's a renewal:** If you're not sure whether a patient is a new lead or a renewal, ask Rob, Matt, or the lead owner before booking. They can confirm which type of appointment it is — New or Renewal.
+
 ## Do's and don'ts
 
 | Do | Don't |
 | --- | --- |
+| Book renewals on the **MWC Renewal** calendar | Don't book renewals on the regular clinic calendars (Book in Richmond/Newport News/Virginia Beach) |
 | Let the system move cards | Don't drag cards between stages (except to record the visit outcome) |
 | Fill PVO — Start Here after every visit | Don't edit system fields or tags |
 | Mark outcomes in Mission Control when the task says | Don't cancel and rebook to move a visit — edit the appointment instead |
