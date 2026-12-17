@@ -75,13 +75,14 @@ function shortName(name: string): string {
 function formatDate(isoDate: string): string {
   try {
     const d = new Date(isoDate);
-    return d.toLocaleDateString("en-US", {
+    return d.toLocaleString("en-US", {
       year: "numeric",
       month: "short",
       day: "numeric",
       hour: "numeric",
       minute: "2-digit",
       hour12: true,
+      timeZone: "America/New_York",
     });
   } catch {
     return isoDate;
