@@ -203,6 +203,32 @@ Tasks are assigned to the lead's owner and are due the same day. Most come with 
 
 **FYI emails (no task):** "New booking" and "Visit moved" emails go to consult-results@menswellnesscenters.com. You'll also see GHL bell notifications for new leads and second calls.
 
+### Escalation form (coming soon)
+
+When a situation goes beyond your normal workflow, escalate to Rob B or Matt B. Always include a clear explanation of what happened.
+
+**Escalation Description** — explain what happened, what the patient said, what you offered, and where it stands now. Write it so someone reading it for the first time has the full picture without needing to ask follow-up questions.
+
+**Escalation Type** — pick the one that matches:
+
+- Angry/upset about experience
+- Threatening to harm an employee
+- Threatening a 1-star review
+- Requesting a refund
+- Medical complaint
+- Repeated no-contact
+
+**Last Known Stage** — where in the pipeline the person was when the problem happened:
+
+- Consultation Booked / Intake Received
+- Sold
+- Renewal
+- Showed
+- A&D
+- MAR
+- Disqualified
+- Lost
+
 ## Best practices for the Contact Center
 
 Your job is to be the first point of contact. You call, text, email, and get the lead ready for their visit. The PCC closes the deal — but they can only do that if you've done your part first.

@@ -153,6 +153,32 @@ VAs do the daily tasks. Rob B and Matt B take escalations.
 | Re-opt-in | Rob B / Matt B |
 | Find clinic | Rob B / Matt B |
 
+### Escalation form (coming soon)
+
+When a situation goes beyond your normal workflow, escalate to Rob B or Matt B. Always include a clear explanation of what happened.
+
+**Escalation Description** — explain what happened, what the patient said, what you offered, and where it stands now. Write it so someone reading it for the first time has the full picture without needing to ask follow-up questions.
+
+**Escalation Type** — pick the one that matches:
+
+- Angry/upset about experience
+- Threatening to harm an employee
+- Threatening a 1-star review
+- Requesting a refund
+- Medical complaint
+- Repeated no-contact
+
+**Last Known Stage** — where in the pipeline the person was when the problem happened:
+
+- Consultation Booked / Intake Received
+- Sold
+- Renewal
+- Showed
+- A&D
+- MAR
+- Disqualified
+- Lost
+
 ## Edge cases: Special situations
 
 ### No answer or bad number
