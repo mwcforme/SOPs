@@ -201,7 +201,7 @@ If an appointment was booked incorrectly (wrong time, wrong clinic, wrong contac
 8. **A&D rate and top reasons:** the percent of shows that don't buy, and the most common reasons why.
 9. **Payment mix:** the split between paid in full (PIF) and financed (SF, CARE, MAG).
 
-## Best practices: Notes, tasks, and communication
+## How to work leads: notes, communication, and the contact page
 
 ### Leave good notes
 
