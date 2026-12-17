@@ -364,6 +364,8 @@ If you book a renewal on a regular clinic calendar, the system treats it as a ne
 
 **How to tell if it's a renewal:** If you're not sure whether a patient is a new lead or a renewal, ask Rob, Matt, or the lead owner before booking. They can confirm which type of appointment it is — New or Renewal.
 
+**The Renewals system is live now.** If someone books a renewal on the default location calendars (Book in Richmond, Newport News, or Virginia Beach), the system will send a notification to the contact owner and followers and create a task to invalidate that appointment and rebook it on the MWC Renewal calendar.
+
 ## Do's and don'ts
 
 | Do | Don't |
