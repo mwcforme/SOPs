@@ -16,11 +16,11 @@ This guide covers how leads move through the pipeline, who owns what, and what e
 
 Each clinic has assigned PCCs. When a new lead comes in, the lead is assigned to a PCC **based on the lead's clinic location** — not round-robin.
 
-| Role | People | What They Do |
+| Clinic | PCC Lead | What They Do |
 | --- | --- | --- |
-| **PCC — Richmond** | PCCs assigned to Richmond | Own leads for Richmond. One PCC per lead, accountable for the outcome |
-| **PCC — Newport News** | PCCs assigned to Newport News | Own leads for Newport News |
-| **PCC — Virginia Beach** | PCCs assigned to Virginia Beach | Own leads for Virginia Beach |
+| **Richmond** | D'Sean | Owns leads for Richmond. One PCC per lead, accountable for the outcome |
+| **Newport News** | Ashley | Owns leads for Newport News |
+| **Virginia Beach** | Conner | Owns leads for Virginia Beach |
 
 **Key rule:** Lead ownership follows the **clinic location**, not a round-robin rotation. When a lead's clinic is known, the lead goes to a PCC at that clinic.
 
