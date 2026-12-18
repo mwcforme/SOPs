@@ -161,23 +161,23 @@ When a situation goes beyond your normal workflow, escalate to Rob B or Matt B. 
 
 **Escalation Type** — pick the one that matches:
 
-- Angry/upset about experience
-- Threatening to harm an employee
-- Threatening a 1-star review
-- Requesting a refund
-- Medical complaint
-- Repeated no-contact
+- **Angry/upset about experience** — the patient is unhappy with their visit, billing, wait time, or a staff interaction. They're not threatening, but they need someone with authority to resolve it.
+- **Threatening to harm an employee** — any threat of violence, verbal or physical, in person or over the phone. Stop the conversation immediately and escalate. Do not engage further.
+- **Threatening a 1-star review** — the patient says they'll leave a negative review unless something is resolved. This is a service recovery opportunity — the right response can turn it around.
+- **Requesting a refund** — the patient wants money back or is disputing a charge. Include the amount, what it's for, the date of the charge, and their reason.
+- **Medical complaint** — the patient reports a side effect, adverse reaction, or concern about their treatment. Do not give medical advice. Escalate to the provider.
+- **Repeated no-contact** — the patient has been unreachable after multiple call attempts and has an active issue (open complaint, pending refund, unresolved visit). Include how many attempts, which channels you tried, and what the open issue is.
 
 **Last Known Stage** — where in the pipeline the person was when the problem happened:
 
-- Consultation Booked / Intake Received
-- Sold
-- Renewal
-- Showed
-- A&D
-- MAR
-- Disqualified
-- Lost
+- **Consultation Booked / Intake Received** — they haven't visited yet
+- **Showed** — they came in for their visit
+- **Sold** — they already paid
+- **Renewal** — existing member
+- **A&D** — showed but didn't buy
+- **MAR** — waiting on doctor review
+- **Disqualified** — told they're not a fit
+- **Lost** — already closed out
 
 ## Edge cases: Special situations
 
