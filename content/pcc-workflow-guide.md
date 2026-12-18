@@ -349,6 +349,43 @@ Use advanced filters to:
 
 **Tip:** You can combine multiple filters. For example, filter by Owner = you + Stage = SDR Outreach Started to see only your leads that need follow-up. Click the X to remove a filter, or clear all to reset.
 
+### How to create a walk-in appointment
+
+A walk-in is someone who shows up at the clinic without a booking. They may not exist in GHL yet. Here's how to handle it step by step.
+
+**Step 1: Check if the contact already exists**
+
+Go to **Contacts** in the left sidebar menu. Search by name, phone number, or email. If they're already in the system, skip to Step 3. **Do not create a duplicate.**
+
+**Step 2: Create the contact**
+
+If they don't exist, hover over the **person icon** next to Contacts in the left sidebar and click to create a new contact. Fill in:
+
+- **First name** and **Last name**
+- **Phone number**
+- **Email** (if available)
+- **Timezone:** Eastern (EST)
+- **Preferred location:** the clinic they're at (Richmond, Newport News, or Virginia Beach)
+- **Contact type:** Lead
+- **Channel:** Walk-in
+
+Always choose **Walk-in** as the channel type — this is how the system knows this person came in without booking online.
+
+**Step 3: Create the appointment**
+
+Once the contact is created (or found), go to their contact page:
+
+1. In the **right sidebar**, click the **Calendar** icon.
+2. Click **Add** to create a new appointment.
+3. Choose the **clinic calendar** that matches their location (Book in Richmond, Newport News, or Virginia Beach). If they're a renewal, use **MWC Renewal** instead.
+4. Keep the appointment title as it is — don't change it.
+5. If the walk-in arrived at an odd time (like 8:32 instead of 8:30), choose **Custom appointment** to set the exact time.
+6. Set the appointment status to **Confirmed** — walk-ins are already at the clinic, so they are confirmed immediately. **Do not set to New.**
+7. Add a **note** to the appointment (e.g., "Walk-in, arrived at 8:30 AM, interested in TRT").
+8. Review everything — name, clinic, time, status — before clicking **Create**.
+
+**Important:** Walk-ins are the **only** exception to the "always set to New" rule. Every other manually created appointment stays New and goes through the confirmation flow. Walk-ins skip it because the patient is already there.
+
 ### Renewal appointments: use the right calendar
 
 **All renewal appointments must be booked on the MWC Renewal calendar — not the regular clinic calendars.**
