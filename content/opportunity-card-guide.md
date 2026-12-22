@@ -99,7 +99,7 @@ A new patient typically moves through these stages:
 
 ### Which fields go with which outcome
 
-- **Sold:** products, terms, prices, pay type, discount, amount collected, down payment, down payment method
+- **Sold:** products, terms, prices, pay type, discount, amount collected, down payment (optional — leave blank if none, do not type $0), down payment method
 - **A&D:** A&D Reason (and A&D Other if the reason is "Others")
 - **Disqualified:** Disqualified Reason (MUT or Not a fit)
 - **MAR:** Consult Notes (at least 25 characters)

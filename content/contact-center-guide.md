@@ -99,13 +99,13 @@ You are the bridge between the lead and the PCC. Every call you make, every note
 
 ### Rescheduling — the right way
 
-1. Open the **existing** appointment and change the date/time.
-2. Save. The system texts the new time automatically.
-3. If the new time is more than 24 hours away, the patient is asked to reply YES again. Within 24 hours, it confirms automatically.
+**Do not cancel and rebook.** Keep the original appointment status as **Confirmed** and create a **new** appointment with status **New**. This way the patient gets a fresh confirmation text and can reply YES.
 
-**You can also change the calendar/location** on the same appointment. If a contact asks to book at a different clinic, just edit the existing appointment and swap the calendar — no need to delete or create a new one.
+1. Leave the original appointment as-is — do not change its status.
+2. Create a **new appointment** for the new date/time. Set the status to **New**.
+3. The patient will receive the confirmation text for the new appointment.
 
-**Do NOT cancel and rebook.** That sends cancellation texts to the patient.
+**You can also change the calendar/location** on the same appointment if the patient just wants a different clinic. Edit the existing appointment and swap the calendar — no need to delete or create a new one.
 
 ### Fixing a wrong appointment
 
@@ -119,9 +119,12 @@ If an appointment was booked incorrectly (wrong time, wrong clinic, wrong contac
 
 ### Cancelling
 
-**Only cancel when the patient explicitly tells you to cancel.** Never cancel on your own or to fix a mistake — use the Invalid + Delete process above instead.
+**Only cancel if the patient explicitly told you to cancel** — by phone, email, or text. Never cancel on your own judgment or to fix a mistake.
 
-When a patient truly wants to cancel, the system sends win-back texts automatically. If they can't be texted, you get a "J2 Rebook cancelled visit" task.
+- If they just want to cancel and **not** rebook, change the appointment status to **Cancelled**.
+- If they want to rebook at a different time, **don't cancel** — keep the original as Confirmed and create a new appointment as New (see "Rescheduling" above).
+
+When a patient truly cancels, the system sends win-back texts automatically. If they can't be texted, you get a "J2 Rebook cancelled visit" task.
 
 ### Opt-outs
 

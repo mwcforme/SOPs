@@ -349,6 +349,18 @@ Use advanced filters to:
 
 **Tip:** You can combine multiple filters. For example, filter by Owner = you + Stage = SDR Outreach Started to see only your leads that need follow-up. Click the X to remove a filter, or clear all to reset.
 
+### Cancelling and rebooking appointments
+
+**Cancelling:** Only cancel if the patient explicitly told you to — by phone, email, or text. If they just want to cancel and not rebook, change the appointment status to **Cancelled**.
+
+**Rebooking:** If the patient wants a different time, **don't cancel** the original. Keep the original appointment status as **Confirmed** and create a **new** appointment with status **New**. The patient gets a fresh confirmation text and can reply YES.
+
+**The key difference:** cancelling = patient doesn't want any appointment. Rebooking = patient wants a different time, so the old one stays Confirmed and a new one starts the confirmation flow.
+
+### Down Payment field is now optional
+
+**If there is no down payment, leave the field blank** — do not type $0. Typing $0 was blocking opportunity cards from moving to the correct stage. Leave it empty and the card will move correctly.
+
 ### How to create a walk-in appointment
 
 A walk-in is someone who shows up at the clinic without a booking. They may not exist in GHL yet. Here's how to handle it step by step.

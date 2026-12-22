@@ -16,6 +16,10 @@ These rules apply to everyone — PCCs, VAs, contact center staff, and managers.
 
 **The appointment will still show as "New" in the system. That is only how it is displayed — it does not affect anything. Nothing needs to be done about it.**
 
+## Important: Down Payment field on opportunity cards
+
+**The Down Payment field is now optional.** If there is no down payment, **leave the field blank** — do not type $0. Typing $0 was blocking opportunity cards from moving to the correct stage. If there's no down payment, just leave it empty and the card will move correctly.
+
 ## Important: Intake forms
 
 **Never copy and paste an intake link from one contact to another. Each link belongs to one patient.**
