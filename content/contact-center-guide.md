@@ -13,7 +13,7 @@ The J2 system handles most texts, emails, card moves and record-keeping automati
 ## The basics: 5 golden rules
 
 - **Let the system move cards.** The only exception is recording the visit outcome (see "How to record the outcome").
-- **Don't edit system fields.** Anything marked "System — do not edit" is managed automatically. *(PVO visit-outcome fields are in progress — skip those for now.)*
+- **Don't edit system fields.** Anything marked "System — do not edit" is managed automatically. You only fill the PVO visit-outcome fields.
 - **Work your tasks.** Every alert creates a task assigned to the lead's owner. Complete it, then mark it done.
 - **Always pick a call result.** After every call, choose a disposition. The system uses it to decide what happens next.
 - **Don't touch calendar settings.** Book, move and cancel appointments — that's it.
@@ -147,16 +147,7 @@ The alert clears itself once they're booked or show up. You don't need to change
 
 ## How to record the outcome after a visit
 
-**TEMPORARY — PVO fields are not live yet.** Until PVO fields are turned on, record all outcomes in **Mission Control only**. Do not use the PVO dropdown or the PVO fields on the card. The steps below describe the future process — follow them once you are told PVO is live.
-
-### Current process (until PVO is live)
-
-1. Open **Mission Control**.
-2. Find the appointment on the **Consult Board**.
-3. Record the outcome there (Sold, A&D, No-Show, etc.) with all required fields.
-4. Mark the "J2 Mark outcome" task complete in GHL.
-
-### Future process (once PVO is live)
+This is the **one thing you do by hand** on the opportunity card after a visit.
 
 ### Option A — The dropdown (recommended)
 

@@ -74,10 +74,10 @@ The system handles confirmation automatically:
 | Do | Don't |
 | --- | --- |
 | Let the system create and move cards | Don't create cards by hand — it makes duplicates |
-| Fill **PVO — Start Here** after every visit (once PVO is live) | Don't delete cards, even old or lost ones |
+| Fill **PVO — Start Here** after every visit | Don't delete cards, even old or lost ones |
 | Drag a card only to put it in its matching outcome stage | Don't drag cards for any other reason |
 | Fix a wrong outcome by changing **PVO — Outcome** | Don't make a new card to "start over" |
-| Record outcomes in **Mission Control** until PVO is live | Don't edit Stage, Status, Visit Location, Sale Type, or System sections |
+| Record outcomes using **PVO — Start Here** on the opportunity card | Don't edit Stage, Status, Visit Location, Sale Type, or System sections |
 
 ## Do's and don'ts: Leads and contacts
 

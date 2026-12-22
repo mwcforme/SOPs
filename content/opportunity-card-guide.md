@@ -61,16 +61,7 @@ A new patient typically moves through these stages:
 
 ## How to record a post-visit outcome
 
-**TEMPORARY — PVO fields are not live yet.** Until PVO fields are turned on, record all outcomes in **Mission Control only**. Do not use the PVO dropdown or the PVO fields on the card. The steps below describe the future process — follow them once you are told PVO is live.
-
-### Current process (until PVO is live)
-
-1. Open **Mission Control**.
-2. Find the appointment on the **Consult Board**.
-3. Record the outcome there (Sold, A&D, No-Show, etc.) with all required fields.
-4. Mark the "J2 Mark outcome" task complete in GHL.
-
-### Future process (once PVO is live)
+This is the **one thing you do by hand** on the opportunity card after a visit.
 
 ### Option A — The dropdown (recommended)
 
